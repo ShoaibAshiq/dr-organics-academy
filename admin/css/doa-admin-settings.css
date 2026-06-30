@@ -1,0 +1,93 @@
+#doa-admin-panel .doa-settings-wrap{
+	max-width: 960px;
+}#doa-admin-panel .doa-settings-wrap .doa-settings-panel{
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: none;
+	padding: 20px 24px 8px;
+	margin: 0 0 16px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}#doa-admin-panel .doa-settings-wrap .form-table th{
+	width: 220px;
+}#doa-admin-panel .doa-settings-wrap .doa-color-picker{
+	width: 40px;
+	height: 40px;
+	padding: 2px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	cursor: pointer;
+	vertical-align: middle;
+}#doa-admin-panel .doa-media-field .doa-media-preview{
+	margin: 0 0 10px;
+}#doa-admin-panel .doa-media-field .doa-media-preview img{
+	display: block;
+	max-width: 220px;
+	max-height: 120px;
+	height: auto;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #f6f7f7;
+	padding: 4px;
+}#doa-admin-panel .doa-media-field .doa-media-actions{
+	margin: 0;
+}#doa-admin-panel .doa-media-field .doa-media-actions .button + .button{
+	margin-left: 6px;
+}#doa-admin-panel .doa-settings-wrap .doa-settings-tabs{
+	margin-bottom: 0;
+}#doa-admin-panel .doa-hex-color-field{
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}#doa-admin-panel .doa-hex-color-input{
+	max-width: 140px;
+}#doa-admin-panel .doa-hex-color-swatch{
+	display: inline-block;
+	width: 28px;
+	height: 28px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	flex: 0 0 28px;
+}#doa-admin-panel .doa-color-replace-actions{
+	max-width: 640px;
+}#doa-admin-panel .doa-color-replace-progress{
+	margin-top: 14px;
+}#doa-admin-panel .doa-progress-bar{
+	width: 100%;
+	height: 14px;
+	background: #ececec;
+	border-radius: 999px;
+	overflow: hidden;
+}#doa-admin-panel .doa-progress-fill{
+	height: 100%;
+	width: 0;
+	background: linear-gradient(90deg, #0B3D2C, #2A7D2E);
+	transition: width 0.25s ease;
+}#doa-admin-panel .doa-progress-status{
+	margin: 8px 0 0;
+	font-weight: 600;
+}#doa-admin-panel .doa-color-replace-error{
+	margin-top: 12px;
+	padding: 8px 12px;
+}#doa-admin-panel .doa-color-history-table{
+	margin-top: 8px;
+}#doa-admin-panel .doa-color-history-table .doa-history-color-preview, #doa-admin-panel .doa-color-history-table .doa-color-swatch{
+	width: 28px;
+	height: 28px;
+	padding: 0;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	vertical-align: middle;
+	margin-right: 8px;
+}#doa-admin-panel .doa-color-history-table code{
+	vertical-align: middle;
+}#doa-admin-panel .doa-font-preview{
+	margin-top: 12px;
+	padding: 14px 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f6f7f7;
+	font-size: 18px;
+	line-height: 1.5;
+}#doa-admin-panel .doa-google-font-select{
+	min-width: 220px;
+}

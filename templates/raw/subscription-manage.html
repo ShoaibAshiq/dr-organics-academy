@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Manage Subscription — Dr Organics Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body">
+
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+
+    <div class="dro-dashboard-wrap">
+
+        <aside class="dro-dashboard-sidebar" id="dro-dashboard-sidebar">
+            <nav class="dro-sidebar-nav">
+                <a href="dashboard.html"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+                <a href="video-library.html"><i class="fas fa-play-circle"></i><span>Video Library</span></a>
+                <a href="notifications.html"><i class="fas fa-bell"></i><span>Notifications</span><span class="dro-sidebar-count">2</span></a>
+                <a href="profile.html"><i class="fas fa-user"></i><span>My Profile</span></a>
+                <a href="subscription-manage.html" class="active"><i class="fas fa-credit-card"></i><span>Subscription</span></a>
+                <a href="login.html" class="dro-sidebar-logout"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a>
+            </nav>
+        </aside>
+
+        <div class="dro-dashboard-content-col">
+
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="dashboard.html" class="dro-topbar-logo"><img src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png" alt="Dr Organics Academy"></a>
+                <div class="dro-topbar-actions">
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-notify-toggle" aria-label="Notifications" aria-expanded="false"><i class="far fa-bell"></i><span class="dro-topbar-notify-badge">2</span></button>
+                        <div class="dro-notify-dropdown" id="dro-notify-dropdown">
+                            <div class="dro-notify-dropdown-head"><h4>Notifications</h4><span class="dro-notify-dropdown-count">2 new</span></div>
+                            <div class="dro-notify-dropdown-body">
+                                <div class="dro-notification-item unread"><div class="dro-notif-icon dro-notif-green"><i class="fas fa-video"></i></div><div class="dro-notif-content"><p class="dro-notif-text">New video: <strong>Building Your First Living Soil Bed</strong></p><span class="dro-notif-time">2 days ago</span></div></div>
+                            </div>
+                            <div class="dro-notify-dropdown-foot"><a href="notifications.html">View all notifications</a></div>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="dro-topbar-user">
+                        <span class="dro-topbar-avatar">SM</span>
+                        <span class="dro-topbar-name d-none d-sm-inline">Sarah Mitchell</span>
+                    </a>
+                </div>
+            </header>
+
+            <main class="dro-dashboard-main">
+
+                <div class="dro-page-header">
+                    <h2 class="dro-page-title">Subscription Management</h2>
+                    <p class="dro-page-sub">View your plan, billing details and manage your Academy membership.</p>
+                </div>
+
+                <div class="row">
+
+                    <div class="col-lg-5 col-12">
+                        <div class="dro-sub-manage-card">
+                            <div class="dro-sub-manage-head">
+                                <span class="dro-active-badge dro-sub-manage-badge">Active</span>
+                                <h3>Academy Monthly</h3>
+                                <div class="dro-sub-manage-price">&pound;5<small>/month</small></div>
+                            </div>
+                            <ul class="dro-sub-manage-details">
+                                <li class="dro-sub-manage-billing"><i class="far fa-calendar-alt"></i> Next billing: <strong>14 July 2026</strong></li>
+                                <li><i class="fas fa-credit-card"></i> Payment: <strong>Visa ending 4242</strong></li>
+                                <li><i class="fas fa-sync-alt"></i> Billing: <strong>Monthly recurring</strong></li>
+                                <li><i class="fas fa-leaf"></i> Member since: <strong>14 May 2026</strong></li>
+                            </ul>
+                            <hr class="dro-sub-card-divider">
+                            <p class="dro-sub-manage-note">Your access continues until the end of your current billing period if you cancel.</p>
+                            <button type="button" class="main-btn filled-btn dro-btn-full" id="dro-cancel-sub-btn">
+                                <i class="fas fa-times-circle mr-2"></i> Cancel Membership
+                            </button>
+                            <a href="subscription.html" class="main-btn primary-btn dro-btn-full dro-sub-reactivate-btn" id="dro-reactivate-sub-btn">
+                                <i class="fas fa-redo mr-2"></i> Reactivate Subscription
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 col-12">
+                        <div class="dro-admin-panel">
+                            <h3 class="dro-panel-label"><i class="fas fa-arrow-up mr-2"></i>Upgrade Plan</h3>
+                            <p class="dro-admin-panel-sub">You are currently on our only available plan. All Academy content is included.</p>
+                            <ul class="dro-feature-list">
+                                <li class="dro-feature-item"><i class="fas fa-check"></i><span>Unlimited video access</span></li>
+                                <li class="dro-feature-item"><i class="fas fa-check"></i><span>New videos every week</span></li>
+                                <li class="dro-feature-item"><i class="fas fa-check"></i><span>Grow guides and feed charts</span></li>
+                                <li class="dro-feature-item"><i class="fas fa-check"></i><span>Comment and interact on videos</span></li>
+                            </ul>
+                            <p class="dro-sub-upgrade-note">New plans will appear here when available. Need help? <a href="mailto:info@drorganicslivingsoil.co.uk">Contact support</a></p>
+                        </div>
+
+                        <div class="dro-admin-panel">
+                            <h3 class="dro-panel-label"><i class="fas fa-history mr-2"></i>Billing History</h3>
+                            <div class="table-responsive">
+                                <table class="table dro-admin-table">
+                                    <thead>
+                                        <tr><th>Date</th><th>Amount</th><th>Status</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>14 Jun 2026</td><td>&pound;5.00</td><td><span class="dro-status-badge dro-status-completed">Paid</span></td></tr>
+                                        <tr><td>14 May 2026</td><td>&pound;5.00</td><td><span class="dro-status-badge dro-status-completed">Paid</span></td></tr>
+                                        <tr><td>14 Apr 2026</td><td>&pound;5.00</td><td><span class="dro-status-badge dro-status-completed">Paid</span></td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- Cancel confirmation modal -->
+    <div class="modal fade dro-cancel-modal" id="dro-cancel-modal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-body text-center">
+                    <i class="fas fa-exclamation-circle dro-cancel-modal-icon"></i>
+                    <h4>Cancel Membership?</h4>
+                    <p>Your access will continue until <strong>14 July 2026</strong>. After that, you will lose access to all Academy videos.</p>
+                    <div class="dro-cancel-modal-btns">
+                        <button type="button" class="main-btn filled-btn" data-dismiss="modal">Keep Membership</button>
+                        <button type="button" class="main-btn primary-btn" id="dro-confirm-cancel">Yes, Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/membership.js"></script>
+</body>
+</html>

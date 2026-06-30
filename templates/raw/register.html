@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Create Account — Dr Organics Academy</title>
+
+    <!--====== Google Fonts ======-->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!--====== Bootstrap 4 CSS ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!--====== Font Awesome ======-->
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <!--====== Gadden Default CSS ======-->
+    <link rel="stylesheet" href="assets/css/default.css">
+    <!--====== Gadden Main CSS ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!--====== Dr Organics Membership CSS ======-->
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body>
+
+    <!--====== Register Page Wrapper ======-->
+    <div class="dro-login-wrap gray-bg">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-6 col-lg-7 col-md-9 col-sm-11 col-12">
+
+                    <!--====== Register Card ======-->
+                    <div class="dro-login-card white-bg">
+
+                        <!--====== Heading ======-->
+                        <div class="dro-login-heading text-center">
+                            <h4>Join Dr Organics Academy</h4>
+                            <p>Get instant access to exclusive grow guides, videos &amp; tutorials</p>
+                        </div>
+
+                        <!--====== Benefits Strip ======-->
+                        <div class="dro-benefits-strip">
+                            <div class="row text-center">
+                                <div class="col-4">
+                                    <div class="dro-benefit-item">
+                                        <i class="fas fa-play-circle"></i>
+                                        <span>Exclusive Videos</span>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="dro-benefit-item">
+                                        <i class="fas fa-book-open"></i>
+                                        <span>Grow Guides</span>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="dro-benefit-item">
+                                        <i class="fas fa-users"></i>
+                                        <span>Expert Community</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--====== Error Alert ======-->
+                        <div class="dro-register-error" role="alert">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <span>Please check your details and try again.</span>
+                        </div>
+
+                        <!--====== Success Alert ======-->
+                        <div class="dro-register-success" role="alert">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Account created! Redirecting you to login&hellip;</span>
+                        </div>
+
+                        <!--====== Register Form ======-->
+                        <form class="dro-register-form" action="#" method="post" novalidate>
+
+                            <!--== Full Name ==-->
+                            <div class="form_group dro-field-wrap">
+                                <span class="dro-field-icon">
+                                    <i class="fas fa-user"></i>
+                                </span>
+                                <input
+                                    type="text"
+                                    class="form_control dro-form-input"
+                                    placeholder="Enter your full name"
+                                    name="full_name"
+                                    autocomplete="name"
+                                    required
+                                >
+                            </div>
+
+                            <!--== Email ==-->
+                            <div class="form_group dro-field-wrap">
+                                <span class="dro-field-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </span>
+                                <input
+                                    type="email"
+                                    class="form_control dro-form-input"
+                                    placeholder="Enter your email"
+                                    name="email"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+
+                            <!--== Password ==-->
+                            <div class="form_group dro-field-wrap dro-password-field">
+                                <span class="dro-field-icon">
+                                    <i class="fas fa-lock"></i>
+                                </span>
+                                <input
+                                    type="password"
+                                    class="form_control dro-form-input"
+                                    placeholder="Create a password"
+                                    name="password"
+                                    autocomplete="new-password"
+                                    required
+                                >
+                                <button type="button" class="dro-password-toggle" aria-label="Show password" aria-pressed="false">
+                                    <i class="fas fa-eye" aria-hidden="true"></i>
+                                </button>
+                            </div>
+
+                            <!--== Confirm Password ==-->
+                            <div class="form_group dro-field-wrap dro-password-field">
+                                <span class="dro-field-icon">
+                                    <i class="fas fa-lock"></i>
+                                </span>
+                                <input
+                                    type="password"
+                                    class="form_control dro-form-input"
+                                    placeholder="Confirm your password"
+                                    name="confirm_password"
+                                    autocomplete="new-password"
+                                    required
+                                >
+                                <button type="button" class="dro-password-toggle" aria-label="Show password" aria-pressed="false">
+                                    <i class="fas fa-eye" aria-hidden="true"></i>
+                                </button>
+                            </div>
+
+                            <!--== Terms Checkbox ==-->
+                            <div class="form-check dro-terms-row">
+                                <input
+                                    class="form-check-input dro-terms-check"
+                                    type="checkbox"
+                                    id="termsCheck"
+                                    name="terms"
+                                    required
+                                >
+                                <label class="form-check-label dro-terms-label" for="termsCheck">
+                                    I agree to the
+                                    <a href="terms.html" class="btn-link">Terms &amp; Conditions</a>
+                                    and
+                                    <a href="privacy.html" class="btn-link">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <!--== Submit Button ==-->
+                            <button type="submit" class="main-btn primary-btn dro-btn-full">
+                                <i class="fas fa-leaf mr-2"></i> Create My Account
+                            </button>
+
+                        </form>
+
+                        <!--====== Divider ======-->
+                        <div class="dro-divider">
+                            <span>Already have an account?</span>
+                        </div>
+
+                        <!--====== Log In Button ======-->
+                        <a href="login.html" class="main-btn filled-btn dro-btn-full">
+                            <i class="fas fa-sign-in-alt mr-2"></i> Log In
+                        </a>
+
+                    </div><!--====== End Register Card ======-->
+
+                </div>
+            </div>
+        </div>
+    </div><!--====== End Register Wrap ======-->
+
+    <!--====== jQuery ======-->
+    <script src="assets/js/jquery.min.js"></script>
+    <!--====== Popper JS ======-->
+    <script src="assets/js/popper.min.js"></script>
+    <!--====== Bootstrap 4 JS ======-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!--====== Plugins ======-->
+    <script src="assets/js/plugins.js"></script>
+    <!--====== Dr Organics Membership JS ======-->
+    <script src="assets/js/membership.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Video Library — Dr Organics Academy</title>
+
+    <!--====== Google Fonts ======-->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!--====== Bootstrap 4 CSS ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!--====== Font Awesome ======-->
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <!--====== Gadden Default CSS ======-->
+    <link rel="stylesheet" href="assets/css/default.css">
+    <!--====== Gadden Main CSS ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!--====== Dr Organics Membership CSS ======-->
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body">
+
+    <!--====== Mobile Sidebar Overlay ======-->
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+
+    <div class="dro-dashboard-wrap">
+
+        <!--====== Sidebar ======-->
+        <aside class="dro-dashboard-sidebar" id="dro-dashboard-sidebar">
+
+            <nav class="dro-sidebar-nav">
+                <a href="dashboard.html">
+                    <i class="fas fa-th-large"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="video-library.html" class="active">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Video Library</span>
+                </a>
+                <a href="notifications.html">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                    <span class="dro-sidebar-count">2</span>
+                </a>
+                <a href="profile.html">
+                    <i class="fas fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+                <a href="subscription-manage.html">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Subscription</span>
+                </a>
+                <a href="login.html" class="dro-sidebar-logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </nav>
+
+        </aside><!--====== End Sidebar ======-->
+
+
+        <!--====== Main Column ======-->
+        <div class="dro-dashboard-content-col">
+
+            <!--====== Top Header Bar ======-->
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="dashboard.html" class="dro-topbar-logo">
+                    <img
+                        src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png"
+                        alt="Dr Organics Academy"
+                    >
+                </a>
+
+                <div class="dro-topbar-actions">
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-notify-toggle" aria-label="Notifications" aria-expanded="false">
+                            <i class="far fa-bell"></i>
+                            <span class="dro-topbar-notify-badge">2</span>
+                        </button>
+
+                        <div class="dro-notify-dropdown" id="dro-notify-dropdown">
+                            <div class="dro-notify-dropdown-head">
+                                <h4>Notifications</h4>
+                                <span class="dro-notify-dropdown-count">2 new</span>
+                            </div>
+                            <div class="dro-notify-dropdown-body">
+                                <div class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green">
+                                        <i class="fas fa-video"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New video: <strong>Building Your First Living Soil Bed</strong></p>
+                                        <span class="dro-notif-time">2 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green">
+                                        <i class="fas fa-bullhorn"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Spring growing season guide is now available.</p>
+                                        <span class="dro-notif-time">5 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="dro-notification-item">
+                                    <div class="dro-notif-icon dro-notif-grey">
+                                        <i class="fas fa-receipt"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Payment confirmed — membership renewed.</p>
+                                        <span class="dro-notif-time">2 weeks ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dro-notify-dropdown-foot">
+                                <a href="notifications.html">View all notifications</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="profile.html" class="dro-topbar-user">
+                        <span class="dro-topbar-avatar">SM</span>
+                        <span class="dro-topbar-name d-none d-sm-inline">Sarah Mitchell</span>
+                    </a>
+                </div>
+            </header><!--====== End Topbar ======-->
+
+
+            <!--====== Main Content ======-->
+            <main class="dro-dashboard-main">
+
+                <!--== Page Header ==-->
+                <div class="dro-page-header">
+                    <h2 class="dro-page-title">Video Library</h2>
+                    <p class="dro-page-sub">Browse all Academy videos — grow guides, troubleshooting and feeding schedules.</p>
+                </div>
+
+
+                <!--== Search + Filters ==-->
+                <div class="dro-library-toolbar">
+                    <div class="dro-library-search-wrap">
+                        <form action="#" method="get" id="dro-library-search-form">
+                            <i class="fas fa-search"></i>
+                            <input
+                                type="search"
+                                class="form_control dro-library-search-input"
+                                id="dro-library-search-input"
+                                placeholder="Search videos by title or topic..."
+                                name="q"
+                                autocomplete="off"
+                            >
+                        </form>
+                    </div>
+
+                    <div class="dro-library-filters" id="dro-library-filters">
+                        <button type="button" class="dro-filter-btn active" data-filter="all">All Videos</button>
+                        <button type="button" class="dro-filter-btn" data-filter="grow-guides">Grow Guides</button>
+                        <button type="button" class="dro-filter-btn" data-filter="troubleshooting">Troubleshooting</button>
+                        <button type="button" class="dro-filter-btn" data-filter="feeding-schedules">Feeding Schedules</button>
+                    </div>
+                </div>
+
+
+                <!--== Video Grid ==-->
+                <div class="row dro-library-grid" id="dro-library-grid">
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="grow-guides">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/yRZXQK6vNOM/hqdefault.jpg" alt="How to Make Living Soil for Your Garden">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">14:32</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-green">Grow Guides</span>
+                                <h4 class="dro-lib-title">How to Make Living Soil for Your Garden</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 1.4k</span><span><i class="far fa-comment"></i> 10</span><span><i class="far fa-thumbs-up"></i> 42</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 2 days ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="troubleshooting">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/d7Q33Z7mJ0Q/hqdefault.jpg" alt="Fixing Nutrient Deficiencies in Organic Grows">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">11:08</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-orange">Troubleshooting</span>
+                                <h4 class="dro-lib-title">Fixing Nutrient Deficiencies in Organic Grows</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 892</span><span><i class="far fa-comment"></i> 5</span><span><i class="far fa-thumbs-up"></i> 31</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 4 days ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="feeding-schedules">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/G4iLPljQjOo/hqdefault.jpg" alt="Week-by-Week Organic Feeding Schedule">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">22:45</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-blue">Feeding Schedules</span>
+                                <h4 class="dro-lib-title">Week-by-Week Organic Feeding Schedule</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 2.1k</span><span><i class="far fa-comment"></i> 12</span><span><i class="far fa-thumbs-up"></i> 56</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 1 week ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="grow-guides">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/uH_xHEWFH1Q/hqdefault.jpg" alt="Building Your First No-Till Living Soil Bed">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">18:20</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-green">Grow Guides</span>
+                                <h4 class="dro-lib-title">Building Your First No-Till Living Soil Bed</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 756</span><span><i class="far fa-comment"></i> 6</span><span><i class="far fa-thumbs-up"></i> 28</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 1 week ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="troubleshooting">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/B5_7m5IttQ0/hqdefault.jpg" alt="Diagnosing Root Problems in Living Soil">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">16:54</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-orange">Troubleshooting</span>
+                                <h4 class="dro-lib-title">Diagnosing Root Problems in Living Soil</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 543</span><span><i class="far fa-comment"></i> 4</span><span><i class="far fa-thumbs-up"></i> 19</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 2 weeks ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="feeding-schedules">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/jRkK7bq0XMo/hqdefault.jpg" alt="Compost Tea Brewing for Organic Gardens">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">13:17</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-blue">Feeding Schedules</span>
+                                <h4 class="dro-lib-title">Compost Tea Brewing for Organic Gardens</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 1.1k</span><span><i class="far fa-comment"></i> 7</span><span><i class="far fa-thumbs-up"></i> 35</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 2 weeks ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="grow-guides">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/Lr7V8O2QdXQ/hqdefault.jpg" alt="Understanding Soil Microbiology Basics">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">20:03</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-green">Grow Guides</span>
+                                <h4 class="dro-lib-title">Understanding Soil Microbiology Basics</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 634</span><span><i class="far fa-comment"></i> 3</span><span><i class="far fa-thumbs-up"></i> 22</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 3 weeks ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="troubleshooting">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/Rlz5XwPm4fY/hqdefault.jpg" alt="Preventing Mold and Pests Organically">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">15:41</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-orange">Troubleshooting</span>
+                                <h4 class="dro-lib-title">Preventing Mold and Pests Organically</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 421</span><span><i class="far fa-comment"></i> 2</span><span><i class="far fa-thumbs-up"></i> 15</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 3 weeks ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-12 dro-library-item" data-category="feeding-schedules">
+                        <a href="single-video.html" class="dro-lib-card">
+                            <div class="dro-lib-thumb">
+                                <img src="https://img.youtube.com/vi/6Vh4WqJqXJY/hqdefault.jpg" alt="Top-Dressing and Re-amending Your Soil">
+                                <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                                <span class="dro-video-duration">19:28</span>
+                            </div>
+                            <div class="dro-lib-body">
+                                <span class="dro-video-cat dro-cat-blue">Feeding Schedules</span>
+                                <h4 class="dro-lib-title">Top-Dressing and Re-amending Your Soil</h4>
+                                <div class="dro-video-stats"><span><i class="far fa-eye"></i> 987</span><span><i class="far fa-comment"></i> 9</span><span><i class="far fa-thumbs-up"></i> 38</span></div>
+                                <span class="dro-lib-date"><i class="far fa-calendar-alt"></i> 1 month ago</span>
+                            </div>
+                        </a>
+                    </div>
+
+                </div><!--====== End Video Grid ======-->
+
+                <!--== No Results (hidden by default) ==-->
+                <div class="dro-library-empty" id="dro-library-empty">
+                    <i class="fas fa-search"></i>
+                    <p>No videos match your search. Try a different keyword or category.</p>
+                </div>
+
+
+                <!--== Pagination ==-->
+                <nav class="dro-library-pagination" aria-label="Video library pages">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled">
+                            <span class="page-link"><i class="fas fa-chevron-left"></i></span>
+                        </li>
+                        <li class="page-item active"><span class="page-link">1</span></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Next page"><i class="fas fa-chevron-right"></i></a>
+                        </li>
+                    </ul>
+                </nav>
+
+            </main><!--====== End Main Content ======-->
+
+        </div><!--====== End Main Column ======-->
+
+    </div><!--====== End Dashboard Wrap ======-->
+
+    <!--====== jQuery ======-->
+    <script src="assets/js/jquery.min.js"></script>
+    <!--====== Popper JS ======-->
+    <script src="assets/js/popper.min.js"></script>
+    <!--====== Bootstrap 4 JS ======-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!--====== Plugins ======-->
+    <script src="assets/js/plugins.js"></script>
+    <!--====== Dr Organics Membership JS ======-->
+    <script src="assets/js/membership.js"></script>
+
+</body>
+</html>

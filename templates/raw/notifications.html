@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Notifications — Dr Organics Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body">
+
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+
+    <div class="dro-dashboard-wrap">
+
+        <aside class="dro-dashboard-sidebar" id="dro-dashboard-sidebar">
+            <nav class="dro-sidebar-nav">
+                <a href="dashboard.html"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+                <a href="video-library.html"><i class="fas fa-play-circle"></i><span>Video Library</span></a>
+                <a href="notifications.html" class="active"><i class="fas fa-bell"></i><span>Notifications</span><span class="dro-sidebar-count">2</span></a>
+                <a href="profile.html"><i class="fas fa-user"></i><span>My Profile</span></a>
+                <a href="subscription-manage.html"><i class="fas fa-credit-card"></i><span>Subscription</span></a>
+                <a href="login.html" class="dro-sidebar-logout"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a>
+            </nav>
+        </aside>
+
+        <div class="dro-dashboard-content-col">
+
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="dashboard.html" class="dro-topbar-logo"><img src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png" alt="Dr Organics Academy"></a>
+                <div class="dro-topbar-actions">
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-notify-toggle" aria-label="Notifications" aria-expanded="false"><i class="far fa-bell"></i><span class="dro-topbar-notify-badge">2</span></button>
+                        <div class="dro-notify-dropdown" id="dro-notify-dropdown">
+                            <div class="dro-notify-dropdown-head"><h4>Notifications</h4><span class="dro-notify-dropdown-count">2 new</span></div>
+                            <div class="dro-notify-dropdown-body">
+                                <div class="dro-notification-item unread"><div class="dro-notif-icon dro-notif-green"><i class="fas fa-video"></i></div><div class="dro-notif-content"><p class="dro-notif-text">New video: <strong>Building Your First Living Soil Bed</strong></p><span class="dro-notif-time">2 days ago</span></div></div>
+                            </div>
+                            <div class="dro-notify-dropdown-foot"><a href="notifications.html">View all notifications</a></div>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="dro-topbar-user">
+                        <span class="dro-topbar-avatar">SM</span>
+                        <span class="dro-topbar-name d-none d-sm-inline">Sarah Mitchell</span>
+                    </a>
+                </div>
+            </header>
+
+            <main class="dro-dashboard-main">
+
+                <div class="dro-page-header dro-notif-page-header">
+                    <div>
+                        <h2 class="dro-page-title">Notification Centre</h2>
+                        <p class="dro-page-sub">Stay updated on new videos, announcements and billing alerts.</p>
+                    </div>
+                    <button type="button" class="main-btn filled-btn dro-mark-read-btn" id="dro-mark-all-read">
+                        <i class="fas fa-check-double mr-2"></i> Mark All as Read
+                    </button>
+                </div>
+
+                <div class="dro-library-filters dro-notif-filters" id="dro-notif-filters">
+                    <button type="button" class="dro-filter-btn active" data-notif-filter="all">All</button>
+                    <button type="button" class="dro-filter-btn" data-notif-filter="video">Videos</button>
+                    <button type="button" class="dro-filter-btn" data-notif-filter="announcement">Announcements</button>
+                    <button type="button" class="dro-filter-btn" data-notif-filter="billing">Billing</button>
+                </div>
+
+                <div class="dro-panel dro-notif-centre-panel" id="dro-notif-list">
+
+                    <div class="dro-notification-item unread dro-notif-centre-item" data-notif-type="video">
+                        <div class="dro-notif-icon dro-notif-green"><i class="fas fa-video"></i></div>
+                        <div class="dro-notif-content">
+                            <p class="dro-notif-text">New video uploaded: <strong>Building Your First Living Soil Bed</strong></p>
+                            <span class="dro-notif-time">2 days ago</span>
+                        </div>
+                        <a href="single-video.html" class="dro-notif-action-link">Watch</a>
+                    </div>
+
+                    <div class="dro-notification-item unread dro-notif-centre-item" data-notif-type="announcement">
+                        <div class="dro-notif-icon dro-notif-green"><i class="fas fa-bullhorn"></i></div>
+                        <div class="dro-notif-content">
+                            <p class="dro-notif-text">Spring growing season guide is now available in the library.</p>
+                            <span class="dro-notif-time">5 days ago</span>
+                        </div>
+                        <a href="video-library.html" class="dro-notif-action-link">View</a>
+                    </div>
+
+                    <div class="dro-notification-item dro-notif-centre-item" data-notif-type="video">
+                        <div class="dro-notif-icon dro-notif-grey"><i class="fas fa-video"></i></div>
+                        <div class="dro-notif-content">
+                            <p class="dro-notif-text">New video uploaded: <strong>Week-by-Week Organic Feeding Schedule</strong></p>
+                            <span class="dro-notif-time">1 week ago</span>
+                        </div>
+                        <a href="single-video.html" class="dro-notif-action-link">Watch</a>
+                    </div>
+
+                    <div class="dro-notification-item dro-notif-centre-item" data-notif-type="billing">
+                        <div class="dro-notif-icon dro-notif-grey"><i class="fas fa-receipt"></i></div>
+                        <div class="dro-notif-content">
+                            <p class="dro-notif-text">Payment confirmed — your Academy membership renewed successfully.</p>
+                            <span class="dro-notif-time">2 weeks ago</span>
+                        </div>
+                        <a href="subscription-manage.html" class="dro-notif-action-link">Details</a>
+                    </div>
+
+                    <div class="dro-notification-item dro-notif-centre-item" data-notif-type="announcement">
+                        <div class="dro-notif-icon dro-notif-grey"><i class="fas fa-leaf"></i></div>
+                        <div class="dro-notif-content">
+                            <p class="dro-notif-text">Welcome to Dr Organics Academy — start exploring our grow guides today.</p>
+                            <span class="dro-notif-time">1 month ago</span>
+                        </div>
+                        <a href="video-library.html" class="dro-notif-action-link">Explore</a>
+                    </div>
+
+                    <div class="dro-notification-item dro-notif-centre-item" data-notif-type="billing">
+                        <div class="dro-notif-icon dro-notif-grey"><i class="fas fa-user-check"></i></div>
+                        <div class="dro-notif-content">
+                            <p class="dro-notif-text">Welcome to Dr Organics Academy — your account is now active.</p>
+                            <span class="dro-notif-time">1 month ago</span>
+                        </div>
+                        <a href="profile.html" class="dro-notif-action-link">Profile</a>
+                    </div>
+
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/membership.js"></script>
+</body>
+</html>

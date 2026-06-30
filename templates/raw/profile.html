@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>My Profile — Dr Organics Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body">
+
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+
+    <div class="dro-dashboard-wrap">
+
+        <aside class="dro-dashboard-sidebar" id="dro-dashboard-sidebar">
+            <nav class="dro-sidebar-nav">
+                <a href="dashboard.html"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+                <a href="video-library.html"><i class="fas fa-play-circle"></i><span>Video Library</span></a>
+                <a href="notifications.html"><i class="fas fa-bell"></i><span>Notifications</span><span class="dro-sidebar-count">2</span></a>
+                <a href="profile.html" class="active"><i class="fas fa-user"></i><span>My Profile</span></a>
+                <a href="subscription-manage.html"><i class="fas fa-credit-card"></i><span>Subscription</span></a>
+                <a href="login.html" class="dro-sidebar-logout"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a>
+            </nav>
+        </aside>
+
+        <div class="dro-dashboard-content-col">
+
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="dashboard.html" class="dro-topbar-logo"><img src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png" alt="Dr Organics Academy"></a>
+                <div class="dro-topbar-actions">
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-notify-toggle" aria-label="Notifications" aria-expanded="false"><i class="far fa-bell"></i><span class="dro-topbar-notify-badge">2</span></button>
+                        <div class="dro-notify-dropdown" id="dro-notify-dropdown">
+                            <div class="dro-notify-dropdown-head"><h4>Notifications</h4><span class="dro-notify-dropdown-count">2 new</span></div>
+                            <div class="dro-notify-dropdown-body">
+                                <div class="dro-notification-item unread"><div class="dro-notif-icon dro-notif-green"><i class="fas fa-video"></i></div><div class="dro-notif-content"><p class="dro-notif-text">New video: <strong>Building Your First Living Soil Bed</strong></p><span class="dro-notif-time">2 days ago</span></div></div>
+                                <div class="dro-notification-item unread"><div class="dro-notif-icon dro-notif-green"><i class="fas fa-bullhorn"></i></div><div class="dro-notif-content"><p class="dro-notif-text">Spring growing season guide is now available.</p><span class="dro-notif-time">5 days ago</span></div></div>
+                            </div>
+                            <div class="dro-notify-dropdown-foot"><a href="notifications.html">View all notifications</a></div>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="dro-topbar-user">
+                        <span class="dro-topbar-avatar">SM</span>
+                        <span class="dro-topbar-name d-none d-sm-inline">Sarah Mitchell</span>
+                    </a>
+                </div>
+            </header>
+
+            <main class="dro-dashboard-main">
+
+                <div class="dro-page-header">
+                    <h2 class="dro-page-title">My Profile</h2>
+                    <p class="dro-page-sub">Manage your account details and membership information.</p>
+                </div>
+
+                <div class="row">
+
+                    <div class="col-lg-4 col-12">
+                        <div class="dro-profile-card">
+                            <div class="dro-profile-avatar-wrap">
+                                <div class="dro-profile-avatar-lg" id="dro-profile-avatar-lg">
+                                    <span class="dro-avatar-initials" id="dro-profile-avatar-initials">SM</span>
+                                </div>
+                                <label for="dro-profile-photo-input" class="dro-profile-avatar-edit" title="Change profile photo">
+                                    <i class="fas fa-camera"></i>
+                                </label>
+                            </div>
+                            <button type="button" class="dro-profile-photo-remove" id="dro-profile-photo-remove" hidden>
+                                <i class="fas fa-trash-alt"></i> Remove Photo
+                            </button>
+                            <h3 class="dro-profile-name" id="dro-profile-display-name">Sarah Mitchell</h3>
+                            <p class="dro-profile-email">sarah.m@email.com</p>
+                            <span class="dro-active-badge">Active Member</span>
+                            <p class="dro-profile-since"><i class="far fa-calendar-alt"></i> Member since 14 May 2026</p>
+                        </div>
+
+                        <div class="dro-profile-sub-summary">
+                            <h4>Subscription</h4>
+                            <p class="dro-profile-plan">Academy Monthly — <strong>&pound;5/month</strong></p>
+                            <p class="dro-profile-next-bill">Next billing: <strong>14 July 2026</strong></p>
+                            <a href="subscription-manage.html" class="main-btn primary-btn dro-btn-full">Manage Subscription</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8 col-12">
+                        <div class="dro-admin-panel">
+                            <h3 class="dro-panel-label"><i class="fas fa-user-edit mr-2"></i>Edit Profile</h3>
+
+                            <div class="dro-admin-success" id="dro-profile-success" role="alert">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Profile updated successfully.</span>
+                            </div>
+
+                            <form class="dro-admin-form" id="dro-profile-form">
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-profile-photo-input">Profile Photo</label>
+                                    <div class="dro-admin-file-wrap">
+                                        <input type="file" class="dro-admin-file" id="dro-profile-photo-input" name="photo" accept="image/jpeg,image/png,image/webp,image/jfif,.jfif">
+                                        <label for="dro-profile-photo-input" class="dro-admin-file-label">
+                                            <i class="fas fa-cloud-upload-alt"></i>
+                                            <span id="dro-profile-photo-filename">Choose image (JPG, JFIF, PNG, WEBP — max 2MB)</span>
+                                        </label>
+                                    </div>
+                                    <p class="dro-profile-photo-error" id="dro-profile-photo-error" role="alert" hidden></p>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form_group dro-admin-field">
+                                            <label for="dro-profile-fullname">Full Name</label>
+                                            <input type="text" class="form_control dro-admin-input" id="dro-profile-fullname" name="fullname" value="Sarah Mitchell" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form_group dro-admin-field">
+                                            <label for="dro-profile-email">Email Address</label>
+                                            <input type="email" class="form_control dro-admin-input" id="dro-profile-email" name="email" value="sarah.m@email.com" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-profile-password">New Password <small class="dro-field-optional">(leave blank to keep current)</small></label>
+                                    <input type="password" class="form_control dro-admin-input" id="dro-profile-password" name="password" placeholder="Enter new password">
+                                </div>
+                                <button type="submit" class="main-btn primary-btn"><i class="fas fa-save mr-2"></i> Save Changes</button>
+                            </form>
+                        </div>
+
+                        <div class="dro-admin-panel">
+                            <h3 class="dro-panel-label"><i class="fas fa-chart-bar mr-2"></i>Account Activity</h3>
+                            <ul class="dro-profile-stats-list">
+                                <li><span>Videos Watched</span><strong>24</strong></li>
+                                <li><span>Comments Posted</span><strong>12</strong></li>
+                                <li><span>Member Status</span><strong class="dro-text-green">Active</strong></li>
+                                <li><span>Subscription Plan</span><strong>Academy Monthly</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/membership.js"></script>
+</body>
+</html>

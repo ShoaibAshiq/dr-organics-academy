@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Dashboard — Dr Organics Academy</title>
+
+    <!--====== Google Fonts ======-->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!--====== Bootstrap 4 CSS ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!--====== Font Awesome ======-->
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <!--====== Gadden Default CSS ======-->
+    <link rel="stylesheet" href="assets/css/default.css">
+    <!--====== Gadden Main CSS ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!--====== Dr Organics Membership CSS ======-->
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body">
+
+    <!--====== Mobile Sidebar Overlay ======-->
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+
+    <div class="dro-dashboard-wrap">
+
+        <!--====== Sidebar ======-->
+        <aside class="dro-dashboard-sidebar" id="dro-dashboard-sidebar">
+
+            <nav class="dro-sidebar-nav">
+                <a href="dashboard.html" class="active">
+                    <i class="fas fa-th-large"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="video-library.html">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Video Library</span>
+                </a>
+                <a href="notifications.html">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                    <span class="dro-sidebar-count">2</span>
+                </a>
+                <a href="profile.html">
+                    <i class="fas fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+                <a href="subscription-manage.html">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Subscription</span>
+                </a>
+                <a href="login.html" class="dro-sidebar-logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </nav>
+
+        </aside><!--====== End Sidebar ======-->
+
+
+        <!--====== Main Column (Topbar + Content) ======-->
+        <div class="dro-dashboard-content-col">
+
+            <!--====== Top Header Bar ======-->
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="dashboard.html" class="dro-topbar-logo">
+                    <img
+                        src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png"
+                        alt="Dr Organics Academy"
+                    >
+                </a>
+
+                <div class="dro-topbar-actions">
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-notify-toggle" aria-label="Notifications" aria-expanded="false">
+                            <i class="far fa-bell"></i>
+                            <span class="dro-topbar-notify-badge">2</span>
+                        </button>
+
+                        <div class="dro-notify-dropdown" id="dro-notify-dropdown">
+                            <div class="dro-notify-dropdown-head">
+                                <h4>Notifications</h4>
+                                <span class="dro-notify-dropdown-count">2 new</span>
+                            </div>
+                            <div class="dro-notify-dropdown-body">
+
+                                <div class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green">
+                                        <i class="fas fa-video"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New video: <strong>Building Your First Living Soil Bed</strong></p>
+                                        <span class="dro-notif-time">2 days ago</span>
+                                    </div>
+                                </div>
+
+                                <div class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green">
+                                        <i class="fas fa-bullhorn"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Spring growing season guide is now available.</p>
+                                        <span class="dro-notif-time">5 days ago</span>
+                                    </div>
+                                </div>
+
+                                <div class="dro-notification-item">
+                                    <div class="dro-notif-icon dro-notif-grey">
+                                        <i class="fas fa-receipt"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Payment confirmed — membership renewed.</p>
+                                        <span class="dro-notif-time">2 weeks ago</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="dro-notify-dropdown-foot">
+                                <a href="notifications.html">View all notifications</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="profile.html" class="dro-topbar-user">
+                        <span class="dro-topbar-avatar">SM</span>
+                        <span class="dro-topbar-name d-none d-sm-inline">Sarah Mitchell</span>
+                    </a>
+                </div>
+            </header><!--====== End Topbar ======-->
+
+
+            <!--====== Main Content ======-->
+            <main class="dro-dashboard-main">
+
+                <!--== Page Header ==-->
+                <div class="dro-page-header">
+                    <h2 class="dro-page-title">Overview</h2>
+                    <p class="dro-page-sub">Welcome back, Sarah — here is your Academy at a glance.</p>
+                </div>
+
+
+                <!--== Stats Row ==-->
+                <div class="row dro-stats-row">
+
+                    <div class="col-xl-3 col-md-6 col-sm-6 col-12">
+                        <div class="dro-stat-card">
+                            <div class="dro-stat-icon-wrap">
+                                <i class="fas fa-video dro-stat-icon-inner"></i>
+                            </div>
+                            <div class="dro-stat-num">48</div>
+                            <div class="dro-stat-lbl">Videos Available</div>
+                            <div class="dro-stat-trend dro-trend-up">
+                                <i class="fas fa-arrow-up"></i> 3 new this month
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-md-6 col-sm-6 col-12">
+                        <div class="dro-stat-card">
+                            <div class="dro-stat-icon-wrap">
+                                <i class="fas fa-leaf dro-stat-icon-inner"></i>
+                            </div>
+                            <div class="dro-stat-num">3</div>
+                            <div class="dro-stat-lbl">New This Week</div>
+                            <div class="dro-stat-trend dro-trend-up">
+                                <i class="fas fa-arrow-up"></i> Fresh content
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-md-6 col-sm-6 col-12">
+                        <div class="dro-stat-card">
+                            <div class="dro-stat-icon-wrap">
+                                <i class="fas fa-comments dro-stat-icon-inner"></i>
+                            </div>
+                            <div class="dro-stat-num">12</div>
+                            <div class="dro-stat-lbl">My Comments</div>
+                            <div class="dro-stat-trend dro-trend-neutral">
+                                Across 8 videos
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-md-6 col-sm-6 col-12" id="dro-sub-stat-card">
+                        <div class="dro-stat-card">
+                            <div class="dro-stat-icon-wrap">
+                                <i class="fas fa-check-circle dro-stat-icon-inner dro-sub-stat-icon"></i>
+                            </div>
+                            <div class="dro-stat-num dro-stat-num-sm dro-sub-stat-value">Active</div>
+                            <div class="dro-stat-lbl">Subscription Status</div>
+                            <div class="dro-stat-trend dro-trend-up dro-sub-stat-trend">
+                                <i class="fas fa-shield-alt"></i> Academy Monthly
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!--====== End Stats Row ======-->
+
+
+                <!--== Recent Videos ==-->
+                <div class="dro-section-head">
+                    <h3 class="dro-section-title">Recent Videos</h3>
+                    <a href="video-library.html" class="dro-section-link">View All &rarr;</a>
+                </div>
+
+                <div class="dro-recent-videos-panel dro-lockable-group">
+
+                    <a href="single-video.html" class="dro-video-row-card">
+                        <div class="dro-video-row-thumb">
+                            <img
+                                src="https://img.youtube.com/vi/yRZXQK6vNOM/hqdefault.jpg"
+                                alt="How to Make Living Soil for Your Garden"
+                            >
+                            <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                            <span class="dro-video-duration">14:32</span>
+                        </div>
+                        <div class="dro-video-row-body">
+                            <span class="dro-video-cat dro-cat-green">Grow Guides</span>
+                            <h4 class="dro-video-row-title">How to Make Living Soil for Your Garden</h4>
+                            <p class="dro-video-row-desc">Learn the fundamentals of building a thriving living soil ecosystem from scratch.</p>
+                            <div class="dro-video-row-meta">
+                                <div class="dro-video-stats dro-video-stats-inline"><span><i class="far fa-eye"></i> 1.4k</span><span><i class="far fa-comment"></i> 10</span><span><i class="far fa-thumbs-up"></i> 42</span></div>
+                                <span><i class="far fa-clock"></i> 14 min</span>
+                                <span><i class="far fa-calendar-alt"></i> 2 days ago</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="single-video.html" class="dro-video-row-card">
+                        <div class="dro-video-row-thumb">
+                            <img
+                                src="https://img.youtube.com/vi/d7Q33Z7mJ0Q/hqdefault.jpg"
+                                alt="Fixing Nutrient Deficiencies in Organic Grows"
+                            >
+                            <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                            <span class="dro-video-duration">11:08</span>
+                        </div>
+                        <div class="dro-video-row-body">
+                            <span class="dro-video-cat dro-cat-orange">Troubleshooting</span>
+                            <h4 class="dro-video-row-title">Fixing Nutrient Deficiencies in Organic Grows</h4>
+                            <p class="dro-video-row-desc">Identify and correct yellow leaves, slow growth and common early-stage issues.</p>
+                            <div class="dro-video-row-meta">
+                                <div class="dro-video-stats dro-video-stats-inline"><span><i class="far fa-eye"></i> 892</span><span><i class="far fa-comment"></i> 5</span><span><i class="far fa-thumbs-up"></i> 31</span></div>
+                                <span><i class="far fa-clock"></i> 11 min</span>
+                                <span><i class="far fa-calendar-alt"></i> 4 days ago</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="single-video.html" class="dro-video-row-card">
+                        <div class="dro-video-row-thumb">
+                            <img
+                                src="https://img.youtube.com/vi/G4iLPljQjOo/hqdefault.jpg"
+                                alt="Week-by-Week Organic Feeding Schedule"
+                            >
+                            <span class="dro-video-play-btn"><i class="fas fa-play"></i></span>
+                            <span class="dro-video-duration">22:45</span>
+                        </div>
+                        <div class="dro-video-row-body">
+                            <span class="dro-video-cat dro-cat-blue">Feeding Schedules</span>
+                            <h4 class="dro-video-row-title">Week-by-Week Organic Feeding Schedule</h4>
+                            <p class="dro-video-row-desc">A complete feed chart covering veg through flower using natural amendments.</p>
+                            <div class="dro-video-row-meta">
+                                <div class="dro-video-stats dro-video-stats-inline"><span><i class="far fa-eye"></i> 2.1k</span><span><i class="far fa-comment"></i> 12</span><span><i class="far fa-thumbs-up"></i> 56</span></div>
+                                <span><i class="far fa-clock"></i> 23 min</span>
+                                <span><i class="far fa-calendar-alt"></i> 1 week ago</span>
+                            </div>
+                        </div>
+                    </a>
+
+                </div><!--====== End Recent Videos ======-->
+
+
+                <!--== Bottom Row: Notifications + Subscription ==-->
+                <div class="row dro-bottom-row">
+
+                    <!-- Notifications Panel -->
+                    <div class="col-lg-7 col-12">
+                        <div class="dro-panel">
+                            <div class="dro-panel-head">
+                                <h3 class="dro-section-title">Notifications</h3>
+                            </div>
+
+                            <div class="dro-notification-item unread">
+                                <div class="dro-notif-icon dro-notif-green">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                                <div class="dro-notif-content">
+                                    <p class="dro-notif-text">New video uploaded: <strong>Building Your First Living Soil Bed</strong></p>
+                                    <span class="dro-notif-time">2 days ago</span>
+                                </div>
+                            </div>
+
+                            <div class="dro-notification-item unread">
+                                <div class="dro-notif-icon dro-notif-green">
+                                    <i class="fas fa-bullhorn"></i>
+                                </div>
+                                <div class="dro-notif-content">
+                                    <p class="dro-notif-text">Spring growing season guide is now available in the library.</p>
+                                    <span class="dro-notif-time">5 days ago</span>
+                                </div>
+                            </div>
+
+                            <div class="dro-notification-item">
+                                <div class="dro-notif-icon dro-notif-grey">
+                                    <i class="fas fa-receipt"></i>
+                                </div>
+                                <div class="dro-notif-content">
+                                    <p class="dro-notif-text">Payment confirmed — your Academy membership renewed successfully.</p>
+                                    <span class="dro-notif-time">2 weeks ago</span>
+                                </div>
+                            </div>
+
+                            <div class="dro-notification-item">
+                                <div class="dro-notif-icon dro-notif-grey">
+                                    <i class="fas fa-user-check"></i>
+                                </div>
+                                <div class="dro-notif-content">
+                                    <p class="dro-notif-text">Welcome to Dr Organics Academy — your account is now active.</p>
+                                    <span class="dro-notif-time">1 month ago</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Subscription Info -->
+                    <div class="col-lg-5 col-12">
+                        <div class="dro-subscription-card" id="dro-dash-sub-card">
+                            <h3 class="dro-sub-card-heading">Your Subscription</h3>
+                            <p class="dro-sub-card-plan">Academy Monthly</p>
+                            <div class="dro-sub-card-price-row">
+                                <span class="dro-sub-card-price">&pound;5<small>/month</small></span>
+                                <span class="dro-active-badge dro-dash-sub-badge">Active</span>
+                            </div>
+                            <p class="dro-sub-card-next dro-dash-sub-billing">
+                                <i class="far fa-calendar-alt"></i>
+                                Next billing date: <strong>14 July 2026</strong>
+                            </p>
+                            <hr class="dro-sub-card-divider">
+                            <a href="subscription-manage.html" class="main-btn primary-btn dro-btn-full dro-sub-manage-btn dro-dash-sub-cta">
+                                <i class="fas fa-cog mr-2"></i> Manage Subscription
+                            </a>
+                            <div class="dro-cancel-wrap text-center">
+                                <a href="subscription-manage.html" class="dro-cancel-link">Cancel membership</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!--====== End Bottom Row ======-->
+
+            </main><!--====== End Main Content ======-->
+
+        </div><!--====== End Main Column ======-->
+
+    </div><!--====== End Dashboard Wrap ======-->
+
+    <!--====== jQuery ======-->
+    <script src="assets/js/jquery.min.js"></script>
+    <!--====== Popper JS ======-->
+    <script src="assets/js/popper.min.js"></script>
+    <!--====== Bootstrap 4 JS ======-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!--====== Plugins ======-->
+    <script src="assets/js/plugins.js"></script>
+    <!--====== Dr Organics Membership JS ======-->
+    <script src="assets/js/membership.js"></script>
+
+</body>
+</html>

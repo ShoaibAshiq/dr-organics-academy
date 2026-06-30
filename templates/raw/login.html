@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Login — Dr Organics Academy</title>
+
+    <!--====== Google Fonts ======-->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!--====== Bootstrap 4 CSS ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!--====== Font Awesome ======-->
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <!--====== Gadden Default CSS ======-->
+    <link rel="stylesheet" href="assets/css/default.css">
+    <!--====== Gadden Main CSS ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!--====== Dr Organics Membership CSS ======-->
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body>
+
+    <!--====== Login Page Wrapper ======-->
+    <div class="dro-login-wrap gray-bg">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-5 col-lg-6 col-md-8 col-sm-10 col-12">
+
+                    <!--====== Login Card ======-->
+                    <div class="dro-login-card white-bg">
+
+                        <!--====== Heading ======-->
+                        <div class="dro-login-heading text-center">
+                            <h4>Welcome to Dr Organics Academy</h4>
+                            <p>Log in to access your exclusive growing content</p>
+                        </div>
+
+                        <!--====== Error Alert — shown by membership.js on failed login ======-->
+                        <div class="dro-login-error" role="alert">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <span>Invalid email or password. Please try again.</span>
+                        </div>
+
+                        <!--====== Login Form ======-->
+                        <form class="dro-login-form" action="dashboard.html" method="get" novalidate>
+
+                            <!--== Email ==-->
+                            <div class="form_group dro-field-wrap">
+                                <span class="dro-field-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </span>
+                                <input
+                                    type="email"
+                                    class="form_control dro-form-input"
+                                    placeholder="Enter your email"
+                                    name="email"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+
+                            <!--== Password ==-->
+                            <div class="form_group dro-field-wrap dro-password-field">
+                                <span class="dro-field-icon">
+                                    <i class="fas fa-lock"></i>
+                                </span>
+                                <input
+                                    type="password"
+                                    class="form_control dro-form-input"
+                                    placeholder="Enter your password"
+                                    name="password"
+                                    autocomplete="current-password"
+                                    required
+                                >
+                                <button type="button" class="dro-password-toggle" aria-label="Show password" aria-pressed="false">
+                                    <i class="fas fa-eye" aria-hidden="true"></i>
+                                </button>
+                            </div>
+
+                            <!--== Forgot Password ==-->
+                            <div class="dro-forgot-row">
+                                <a href="forgot-password.html" class="btn-link dro-forgot-link">Forgot Password?</a>
+                            </div>
+
+                            <!--== Login Button ==-->
+                            <button type="submit" class="main-btn primary-btn dro-btn-full">
+                                <i class="fas fa-sign-in-alt mr-2"></i> Login to Academy
+                            </button>
+
+                        </form>
+
+                        <!--====== Divider ======-->
+                        <div class="dro-divider">
+                            <span>New to Dr Organics Academy?</span>
+                        </div>
+
+                        <!--====== Create Account ======-->
+                        <a href="register.html" class="main-btn filled-btn dro-btn-full">
+                            <i class="fas fa-user-plus mr-2"></i> Create an Account
+                        </a>
+
+                    </div><!--====== End Login Card ======-->
+
+                </div>
+            </div>
+        </div>
+    </div><!--====== End Login Wrap ======-->
+
+    <!--====== jQuery ======-->
+    <script src="assets/js/jquery.min.js"></script>
+    <!--====== Popper JS (required by Bootstrap 4) ======-->
+    <script src="assets/js/popper.min.js"></script>
+    <!--====== Bootstrap 4 JS ======-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!--====== Plugins ======-->
+    <script src="assets/js/plugins.js"></script>
+    <!--====== Dr Organics Membership JS ======-->
+    <script src="assets/js/membership.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Members — Dr Organics Academy Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body dro-admin-body">
+
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+    <div class="dro-dashboard-wrap">
+
+        <aside class="dro-dashboard-sidebar dro-admin-sidebar" id="dro-dashboard-sidebar">
+            <div class="dro-admin-sidebar-label"><i class="fas fa-shield-alt"></i> Admin Panel</div>
+            <nav class="dro-sidebar-nav">
+                <a href="admin-dashboard.html"><i class="fas fa-th-large"></i><span>Overview</span></a>
+                <a href="admin-upload-video.html"><i class="fas fa-cloud-upload-alt"></i><span>Upload Video</span></a>
+                <a href="admin-video-library.html"><i class="fas fa-play-circle"></i><span>Video Library</span></a>
+                <a href="admin-videos.html"><i class="fas fa-video"></i><span>Manage Videos</span></a>
+                <a href="admin-comments.html"><i class="fas fa-comments"></i><span>Comments</span><span class="dro-sidebar-count">3</span></a>
+                <a href="admin-members.html" class="active"><i class="fas fa-users"></i><span>Members</span></a>
+                <a href="admin-subscriptions.html"><i class="fas fa-receipt"></i><span>Subscriptions</span></a>
+                <a href="admin-notifications.html"><i class="fas fa-bullhorn"></i><span>Notifications</span></a>
+                <a href="admin-profile.html"><i class="fas fa-user"></i><span>My Profile</span></a>
+                <a href="login.html" class="dro-sidebar-logout"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a>
+            </nav>
+        </aside>
+
+        <div class="dro-dashboard-content-col">
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="admin-dashboard.html" class="dro-topbar-logo"><img src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png" alt="Dr Organics Academy"></a>
+                <div class="dro-topbar-actions">
+                    <span class="dro-admin-topbar-badge d-none d-md-inline">Administrator</span>
+
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-admin-notify-toggle" aria-label="Notifications" aria-expanded="false">
+                            <i class="far fa-bell"></i>
+                            <span class="dro-topbar-notify-badge">3</span>
+                        </button>
+                        <div class="dro-notify-dropdown" id="dro-admin-notify-dropdown">
+                            <div class="dro-notify-dropdown-head">
+                                <h4>Admin Alerts</h4>
+                                <span class="dro-notify-dropdown-count">3 new</span>
+                            </div>
+                            <div class="dro-notify-dropdown-body">
+                                <a href="admin-comments.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-orange"><i class="fas fa-comments"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text"><strong>3 comments</strong> need moderation</p>
+                                        <span class="dro-notif-time">2 hours ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-members.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green"><i class="fas fa-user-plus"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New member signup: <strong>David Khan</strong></p>
+                                        <span class="dro-notif-time">1 day ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-subscriptions.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-red"><i class="fas fa-exclamation-circle"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Failed payment from <strong>David Khan</strong></p>
+                                        <span class="dro-notif-time">2 days ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-subscriptions.html" class="dro-notification-item">
+                                    <div class="dro-notif-icon dro-notif-grey"><i class="fas fa-credit-card"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New subscription: <strong>Emma Wilson</strong></p>
+                                        <span class="dro-notif-time">3 days ago</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="dro-notify-dropdown-foot">
+                                <a href="admin-notifications.html">Send notification to members</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="admin-profile.html" class="dro-topbar-user"><span class="dro-topbar-avatar dro-admin-avatar" id="dro-admin-topbar-avatar">DO</span><span class="dro-topbar-name d-none d-sm-inline" id="dro-admin-topbar-name">Dr Organics Admin</span></a>
+                </div>
+            </header>
+
+            <main class="dro-dashboard-main">
+                <div class="dro-page-header">
+                    <h2 class="dro-page-title">Manage Members</h2>
+                    <p class="dro-page-sub">View all Academy members, suspend or reactivate accounts.</p>
+                </div>
+
+                <section class="dro-admin-panel">
+                    <div class="dro-admin-table-head">
+                        <h3 class="dro-panel-label"><i class="fas fa-users mr-2"></i>All Members</h3>
+                        <span class="dro-admin-table-count">142 total</span>
+                    </div>
+
+                    <div class="dro-admin-toolbar">
+                        <div class="dro-admin-search-wrap">
+                            <i class="fas fa-search"></i>
+                            <input type="search" class="form_control dro-admin-search-input" id="dro-admin-member-search" placeholder="Search by name or email..." autocomplete="off">
+                        </div>
+                        <div class="dro-library-filters dro-admin-filters" id="dro-admin-member-filters">
+                            <button type="button" class="dro-filter-btn active" data-member-filter="all">All</button>
+                            <button type="button" class="dro-filter-btn" data-member-filter="active">Active</button>
+                            <button type="button" class="dro-filter-btn" data-member-filter="pending">Pending</button>
+                            <button type="button" class="dro-filter-btn" data-member-filter="suspended">Suspended</button>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table dro-admin-table">
+                            <thead><tr><th>Name</th><th>Email</th><th>Status</th><th>Joined</th><th>Actions</th></tr></thead>
+                            <tbody id="dro-admin-members-list">
+                                <tr class="dro-admin-member-row" data-member-status="active">
+                                    <td data-label="Name"><strong>Sarah Mitchell</strong></td>
+                                    <td data-label="Email">sarah.m@email.com</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-active">Active</span></td>
+                                    <td data-label="Joined">14 May 2026</td>
+                                    <td data-label="Actions" class="dro-admin-actions"><button type="button" class="dro-action-btn dro-action-view">View</button><button type="button" class="dro-action-btn dro-action-suspend">Suspend</button></td>
+                                </tr>
+                                <tr class="dro-admin-member-row" data-member-status="active">
+                                    <td data-label="Name"><strong>James Porter</strong></td>
+                                    <td data-label="Email">j.porter@email.com</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-active">Active</span></td>
+                                    <td data-label="Joined">2 May 2026</td>
+                                    <td data-label="Actions" class="dro-admin-actions"><button type="button" class="dro-action-btn dro-action-view">View</button><button type="button" class="dro-action-btn dro-action-suspend">Suspend</button></td>
+                                </tr>
+                                <tr class="dro-admin-member-row" data-member-status="active">
+                                    <td data-label="Name"><strong>Lisa Morgan</strong></td>
+                                    <td data-label="Email">lisa.m@email.com</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-active">Active</span></td>
+                                    <td data-label="Joined">28 Apr 2026</td>
+                                    <td data-label="Actions" class="dro-admin-actions"><button type="button" class="dro-action-btn dro-action-view">View</button><button type="button" class="dro-action-btn dro-action-suspend">Suspend</button></td>
+                                </tr>
+                                <tr class="dro-admin-member-row" data-member-status="pending">
+                                    <td data-label="Name"><strong>David Khan</strong></td>
+                                    <td data-label="Email">d.khan@email.com</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-pending">Pending</span></td>
+                                    <td data-label="Joined">10 Jun 2026</td>
+                                    <td data-label="Actions" class="dro-admin-actions"><button type="button" class="dro-action-btn dro-action-view">View</button><button type="button" class="dro-action-btn dro-action-cancel">Cancel</button></td>
+                                </tr>
+                                <tr class="dro-admin-member-row" data-member-status="suspended">
+                                    <td data-label="Name"><strong>Emma Richards</strong></td>
+                                    <td data-label="Email">emma.r@email.com</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-suspended">Suspended</span></td>
+                                    <td data-label="Joined">15 Mar 2026</td>
+                                    <td data-label="Actions" class="dro-admin-actions"><button type="button" class="dro-action-btn dro-action-view">View</button><button type="button" class="dro-action-btn dro-action-reactivate">Reactivate</button></td>
+                                </tr>
+                                <tr class="dro-admin-member-row" data-member-status="active">
+                                    <td data-label="Name"><strong>Tom Bradley</strong></td>
+                                    <td data-label="Email">tom.b@email.com</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-active">Active</span></td>
+                                    <td data-label="Joined">1 Jun 2026</td>
+                                    <td data-label="Actions" class="dro-admin-actions"><button type="button" class="dro-action-btn dro-action-view">View</button><button type="button" class="dro-action-btn dro-action-suspend">Suspend</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/membership.js"></script>
+</body>
+</html>

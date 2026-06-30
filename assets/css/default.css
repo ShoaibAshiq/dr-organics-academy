@@ -1,0 +1,541 @@
+#doa-admin-panel .mt-5, .doa-portal .mt-5{
+  margin-top: 5px; }#doa-admin-panel .mt-10, .doa-portal .mt-10{
+  margin-top: 10px; }#doa-admin-panel .mt-15, .doa-portal .mt-15{
+  margin-top: 15px; }#doa-admin-panel .mt-20, .doa-portal .mt-20{
+  margin-top: 20px; }#doa-admin-panel .mt-25, .doa-portal .mt-25{
+  margin-top: 25px; }#doa-admin-panel .mt-30, .doa-portal .mt-30{
+  margin-top: 30px; }#doa-admin-panel .mt-35, .doa-portal .mt-35{
+  margin-top: 35px; }#doa-admin-panel .mt-40, .doa-portal .mt-40{
+  margin-top: 40px; }#doa-admin-panel .mt-45, .doa-portal .mt-45{
+  margin-top: 45px; }#doa-admin-panel .mt-50, .doa-portal .mt-50{
+  margin-top: 50px; }#doa-admin-panel .mt-55, .doa-portal .mt-55{
+  margin-top: 55px; }#doa-admin-panel .mt-60, .doa-portal .mt-60{
+  margin-top: 60px; }#doa-admin-panel .mt-65, .doa-portal .mt-65{
+  margin-top: 65px; }#doa-admin-panel .mt-70, .doa-portal .mt-70{
+  margin-top: 70px; }#doa-admin-panel .mt-75, .doa-portal .mt-75{
+  margin-top: 75px; }#doa-admin-panel .mt-80, .doa-portal .mt-80{
+  margin-top: 80px; }#doa-admin-panel .mt-85, .doa-portal .mt-85{
+  margin-top: 85px; }#doa-admin-panel .mt-90, .doa-portal .mt-90{
+  margin-top: 90px; }#doa-admin-panel .mt-95, .doa-portal .mt-95{
+  margin-top: 95px; }#doa-admin-panel .mt-100, .doa-portal .mt-100{
+  margin-top: 100px; }#doa-admin-panel .mt-105, .doa-portal .mt-105{
+  margin-top: 105px; }#doa-admin-panel .mt-110, .doa-portal .mt-110{
+  margin-top: 110px; }#doa-admin-panel .mt-115, .doa-portal .mt-115{
+  margin-top: 115px; }#doa-admin-panel .mt-120, .doa-portal .mt-120{
+  margin-top: 120px; }#doa-admin-panel .mt-125, .doa-portal .mt-125{
+  margin-top: 125px; }#doa-admin-panel .mt-130, .doa-portal .mt-130{
+  margin-top: 130px; }#doa-admin-panel .mt-135, .doa-portal .mt-135{
+  margin-top: 135px; }#doa-admin-panel .mt-140, .doa-portal .mt-140{
+  margin-top: 140px; }#doa-admin-panel .mt-145, .doa-portal .mt-145{
+  margin-top: 145px; }#doa-admin-panel .mt-150, .doa-portal .mt-150{
+  margin-top: 150px; }#doa-admin-panel .mt-155, .doa-portal .mt-155{
+  margin-top: 155px; }#doa-admin-panel .mt-160, .doa-portal .mt-160{
+  margin-top: 160px; }#doa-admin-panel .mt-165, .doa-portal .mt-165{
+  margin-top: 165px; }#doa-admin-panel .mt-170, .doa-portal .mt-170{
+  margin-top: 170px; }#doa-admin-panel .mt-175, .doa-portal .mt-175{
+  margin-top: 175px; }#doa-admin-panel .mt-180, .doa-portal .mt-180{
+  margin-top: 180px; }#doa-admin-panel .mt-185, .doa-portal .mt-185{
+  margin-top: 185px; }#doa-admin-panel .mt-190, .doa-portal .mt-190{
+  margin-top: 190px; }#doa-admin-panel .mt-195, .doa-portal .mt-195{
+  margin-top: 195px; }#doa-admin-panel .mt-200, .doa-portal .mt-200{
+  margin-top: 200px; }#doa-admin-panel .mt-205, .doa-portal .mt-205{
+  margin-top: 205px;
+}#doa-admin-panel .mt-210, .doa-portal .mt-210{
+  margin-top: 210px;
+}#doa-admin-panel .mt-215, .doa-portal .mt-215{
+  margin-top: 215px;
+}#doa-admin-panel .mt-220, .doa-portal .mt-220{
+  margin-top: 220px;
+}#doa-admin-panel .mt-225, .doa-portal .mt-225{
+  margin-top: 225px;
+}#doa-admin-panel .mt-230, .doa-portal .mt-230{
+  margin-top: 230px;
+}#doa-admin-panel .mt-235, .doa-portal .mt-235{
+  margin-top: 235px;
+}#doa-admin-panel .mt-240, .doa-portal .mt-240{
+  margin-top: 240px;
+}#doa-admin-panel .mt-245, .doa-portal .mt-245{
+  margin-top: 245px;
+}#doa-admin-panel .mt-250, .doa-portal .mt-250{
+  margin-top: 250px;
+}#doa-admin-panel .mt-255, .doa-portal .mt-255{
+  margin-top: 255px;
+}#doa-admin-panel .mt-260, .doa-portal .mt-260{
+  margin-top: 260px;
+}#doa-admin-panel .mt-265, .doa-portal .mt-265{
+  margin-top: 265px;
+}#doa-admin-panel .mt-270, .doa-portal .mt-270{
+  margin-top: 270px;
+}#doa-admin-panel .mt-275, .doa-portal .mt-275{
+  margin-top: 275px;
+}#doa-admin-panel .mt-280, .doa-portal .mt-280{
+  margin-top: 280px;
+}#doa-admin-panel .mt-285, .doa-portal .mt-285{
+  margin-top: 285px;
+}#doa-admin-panel .mt-290, .doa-portal .mt-290{
+  margin-top: 290px;
+}#doa-admin-panel .mt-295, .doa-portal .mt-295{
+  margin-top: 295px;
+}#doa-admin-panel .mt-300, .doa-portal .mt-300{
+  margin-top: 300px;
+}#doa-admin-panel .mb-5, .doa-portal .mb-5{
+  margin-bottom: 5px; }#doa-admin-panel .mb-10, .doa-portal .mb-10{
+  margin-bottom: 10px; }#doa-admin-panel .mb-15, .doa-portal .mb-15{
+  margin-bottom: 15px; }#doa-admin-panel .mb-20, .doa-portal .mb-20{
+  margin-bottom: 20px; }#doa-admin-panel .mb-25, .doa-portal .mb-25{
+  margin-bottom: 25px; }#doa-admin-panel .mb-30, .doa-portal .mb-30{
+  margin-bottom: 30px; }#doa-admin-panel .mb-35, .doa-portal .mb-35{
+  margin-bottom: 35px; }#doa-admin-panel .mb-40, .doa-portal .mb-40{
+  margin-bottom: 40px; }#doa-admin-panel .mb-45, .doa-portal .mb-45{
+  margin-bottom: 45px; }#doa-admin-panel .mb-50, .doa-portal .mb-50{
+  margin-bottom: 50px; }#doa-admin-panel .mb-55, .doa-portal .mb-55{
+  margin-bottom: 55px; }#doa-admin-panel .mb-60, .doa-portal .mb-60{
+  margin-bottom: 60px; }#doa-admin-panel .mb-65, .doa-portal .mb-65{
+  margin-bottom: 65px; }#doa-admin-panel .mb-70, .doa-portal .mb-70{
+  margin-bottom: 70px; }#doa-admin-panel .mb-75, .doa-portal .mb-75{
+  margin-bottom: 75px; }#doa-admin-panel .mb-80, .doa-portal .mb-80{
+  margin-bottom: 80px; }#doa-admin-panel .mb-85, .doa-portal .mb-85{
+  margin-bottom: 85px; }#doa-admin-panel .mb-90, .doa-portal .mb-90{
+  margin-bottom: 90px; }#doa-admin-panel .mb-95, .doa-portal .mb-95{
+  margin-bottom: 95px; }#doa-admin-panel .mb-100, .doa-portal .mb-100{
+  margin-bottom: 100px; }#doa-admin-panel .mb-105, .doa-portal .mb-105{
+  margin-bottom: 105px; }#doa-admin-panel .mb-110, .doa-portal .mb-110{
+  margin-bottom: 110px; }#doa-admin-panel .mb-115, .doa-portal .mb-115{
+  margin-bottom: 115px; }#doa-admin-panel .mb-120, .doa-portal .mb-120{
+  margin-bottom: 120px; }#doa-admin-panel .mb-125, .doa-portal .mb-125{
+  margin-bottom: 125px; }#doa-admin-panel .mb-130, .doa-portal .mb-130{
+  margin-bottom: 130px; }#doa-admin-panel .mb-135, .doa-portal .mb-135{
+  margin-bottom: 135px; }#doa-admin-panel .mb-140, .doa-portal .mb-140{
+  margin-bottom: 140px; }#doa-admin-panel .mb-145, .doa-portal .mb-145{
+  margin-bottom: 145px; }#doa-admin-panel .mb-150, .doa-portal .mb-150{
+  margin-bottom: 150px; }#doa-admin-panel .mb-155, .doa-portal .mb-155{
+  margin-bottom: 155px; }#doa-admin-panel .mb-160, .doa-portal .mb-160{
+  margin-bottom: 160px; }#doa-admin-panel .mb-165, .doa-portal .mb-165{
+  margin-bottom: 165px; }#doa-admin-panel .mb-170, .doa-portal .mb-170{
+  margin-bottom: 170px; }#doa-admin-panel .mb-175, .doa-portal .mb-175{
+  margin-bottom: 175px; }#doa-admin-panel .mb-180, .doa-portal .mb-180{
+  margin-bottom: 180px; }#doa-admin-panel .mb-185, .doa-portal .mb-185{
+  margin-bottom: 185px; }#doa-admin-panel .mb-190, .doa-portal .mb-190{
+  margin-bottom: 190px; }#doa-admin-panel .mb-195, .doa-portal .mb-195{
+  margin-bottom: 195px; }#doa-admin-panel .mb-200, .doa-portal .mb-200{
+  margin-bottom: 200px; }#doa-admin-panel .mb-205, .doa-portal .mb-205{
+  margin-bottom: 205px; }#doa-admin-panel .mb-210, .doa-portal .mb-210{
+  margin-bottom: 210px; }#doa-admin-panel .mb-215, .doa-portal .mb-215{
+  margin-bottom: 215px; }#doa-admin-panel .mb-220, .doa-portal .mb-220{
+  margin-bottom: 220px; }#doa-admin-panel .mb-225, .doa-portal .mb-225{
+  margin-bottom: 225px; }#doa-admin-panel .mb-230, .doa-portal .mb-230{
+  margin-bottom: 230px; }#doa-admin-panel .mb-235, .doa-portal .mb-235{
+  margin-bottom: 235px; }#doa-admin-panel .mb-240, .doa-portal .mb-240{
+  margin-bottom: 240px; }#doa-admin-panel .mb-245, .doa-portal .mb-245{
+  margin-bottom: 245px; }#doa-admin-panel .mb-250, .doa-portal .mb-250{
+  margin-bottom: 250px; }#doa-admin-panel .mb-255, .doa-portal .mb-255{
+  margin-bottom: 255px; }#doa-admin-panel .mb-260, .doa-portal .mb-260{
+  margin-bottom: 260px; }#doa-admin-panel .mb-265, .doa-portal .mb-265{
+  margin-bottom: 265px; }#doa-admin-panel .mb-270, .doa-portal .mb-270{
+  margin-bottom: 270px; }#doa-admin-panel .mb-275, .doa-portal .mb-275{
+  margin-bottom: 275px; }#doa-admin-panel .mb-280, .doa-portal .mb-280{
+  margin-bottom: 280px; }#doa-admin-panel .mb-285, .doa-portal .mb-285{
+  margin-bottom: 285px; }#doa-admin-panel .mb-290, .doa-portal .mb-290{
+  margin-bottom: 290px; }#doa-admin-panel .mb-295, .doa-portal .mb-295{
+  margin-bottom: 295px; }#doa-admin-panel .mb-300, .doa-portal .mb-300{
+  margin-bottom: 300px; }#doa-admin-panel .ml-5, .doa-portal .ml-5{
+  margin-left: 5px; }#doa-admin-panel .ml-10, .doa-portal .ml-10{
+  margin-left: 10px; }#doa-admin-panel .ml-15, .doa-portal .ml-15{
+  margin-left: 15px; }#doa-admin-panel .ml-20, .doa-portal .ml-20{
+  margin-left: 20px; }#doa-admin-panel .ml-25, .doa-portal .ml-25{
+  margin-left: 25px; }#doa-admin-panel .ml-30, .doa-portal .ml-30{
+  margin-left: 30px; }#doa-admin-panel .ml-35, .doa-portal .ml-35{
+  margin-left: 35px; }#doa-admin-panel .ml-40, .doa-portal .ml-40{
+  margin-left: 40px; }#doa-admin-panel .ml-45, .doa-portal .ml-45{
+  margin-left: 45px; }#doa-admin-panel .ml-50, .doa-portal .ml-50{
+  margin-left: 50px; }#doa-admin-panel .ml-55, .doa-portal .ml-55{
+  margin-left: 55px; }#doa-admin-panel .ml-60, .doa-portal .ml-60{
+  margin-left: 60px; }#doa-admin-panel .ml-65, .doa-portal .ml-65{
+  margin-left: 65px; }#doa-admin-panel .ml-70, .doa-portal .ml-70{
+  margin-left: 70px; }#doa-admin-panel .ml-75, .doa-portal .ml-75{
+  margin-left: 75px; }#doa-admin-panel .ml-80, .doa-portal .ml-80{
+  margin-left: 80px; }#doa-admin-panel .ml-85, .doa-portal .ml-85{
+  margin-left: 85px; }#doa-admin-panel .ml-90, .doa-portal .ml-90{
+  margin-left: 90px; }#doa-admin-panel .ml-95, .doa-portal .ml-95{
+  margin-left: 95px; }#doa-admin-panel .ml-100, .doa-portal .ml-100{
+  margin-left: 100px; }#doa-admin-panel .ml-105, .doa-portal .ml-105{
+  margin-left: 105px; }#doa-admin-panel .ml-110, .doa-portal .ml-110{
+  margin-left: 110px; }#doa-admin-panel .ml-115, .doa-portal .ml-115{
+  margin-left: 115px; }#doa-admin-panel .ml-120, .doa-portal .ml-120{
+  margin-left: 120px; }#doa-admin-panel .ml-125, .doa-portal .ml-125{
+  margin-left: 125px; }#doa-admin-panel .ml-130, .doa-portal .ml-130{
+  margin-left: 130px; }#doa-admin-panel .ml-135, .doa-portal .ml-135{
+  margin-left: 135px; }#doa-admin-panel .ml-140, .doa-portal .ml-140{
+  margin-left: 140px; }#doa-admin-panel .ml-145, .doa-portal .ml-145{
+  margin-left: 145px; }#doa-admin-panel .ml-150, .doa-portal .ml-150{
+  margin-left: 150px; }#doa-admin-panel .ml-155, .doa-portal .ml-155{
+  margin-left: 155px; }#doa-admin-panel .ml-160, .doa-portal .ml-160{
+  margin-left: 160px; }#doa-admin-panel .ml-165, .doa-portal .ml-165{
+  margin-left: 165px; }#doa-admin-panel .ml-170, .doa-portal .ml-170{
+  margin-left: 170px; }#doa-admin-panel .ml-175, .doa-portal .ml-175{
+  margin-left: 175px; }#doa-admin-panel .ml-180, .doa-portal .ml-180{
+  margin-left: 180px; }#doa-admin-panel .ml-185, .doa-portal .ml-185{
+  margin-left: 185px; }#doa-admin-panel .ml-190, .doa-portal .ml-190{
+  margin-left: 190px; }#doa-admin-panel .ml-195, .doa-portal .ml-195{
+  margin-left: 195px; }#doa-admin-panel .ml-200, .doa-portal .ml-200{
+  margin-left: 200px; }#doa-admin-panel .ml-205, .doa-portal .ml-205{
+  margin-left: 205px;
+}#doa-admin-panel .ml-210, .doa-portal .ml-210{
+  margin-left: 210px;
+}#doa-admin-panel .ml-215, .doa-portal .ml-215{
+  margin-left: 215px;
+}#doa-admin-panel .ml-220, .doa-portal .ml-220{
+  margin-left: 220px;
+}#doa-admin-panel .ml-225, .doa-portal .ml-225{
+  margin-left: 225px;
+}#doa-admin-panel .ml-230, .doa-portal .ml-230{
+  margin-left: 230px;
+}#doa-admin-panel .ml-235, .doa-portal .ml-235{
+  margin-left: 235px;
+}#doa-admin-panel .ml-240, .doa-portal .ml-240{
+  margin-left: 240px;
+}#doa-admin-panel .ml-245, .doa-portal .ml-245{
+  margin-left: 245px;
+}#doa-admin-panel .ml-250, .doa-portal .ml-250{
+  margin-left: 250px;
+}#doa-admin-panel .ml-255, .doa-portal .ml-255{
+  margin-left: 255px;
+}#doa-admin-panel .ml-260, .doa-portal .ml-260{
+  margin-left: 260px;
+}#doa-admin-panel .ml-265, .doa-portal .ml-265{
+  margin-left: 265px;
+}#doa-admin-panel .ml-270, .doa-portal .ml-270{
+  margin-left: 270px;
+}#doa-admin-panel .ml-275, .doa-portal .ml-275{
+  margin-left: 275px;
+}#doa-admin-panel .ml-280, .doa-portal .ml-280{
+  margin-left: 280px;
+}#doa-admin-panel .ml-285, .doa-portal .ml-285{
+  margin-left: 285px;
+}#doa-admin-panel .ml-290, .doa-portal .ml-290{
+  margin-left: 290px;
+}#doa-admin-panel .ml-295, .doa-portal .ml-295{
+  margin-left: 295px;
+}#doa-admin-panel .ml-300, .doa-portal .ml-300{
+  margin-left: 300px;
+}#doa-admin-panel .mr-5, .doa-portal .mr-5{
+  margin-right: 5px; }#doa-admin-panel .mr-10, .doa-portal .mr-10{
+  margin-right: 10px; }#doa-admin-panel .mr-15, .doa-portal .mr-15{
+  margin-right: 15px; }#doa-admin-panel .mr-20, .doa-portal .mr-20{
+  margin-right: 20px; }#doa-admin-panel .mr-25, .doa-portal .mr-25{
+  margin-right: 25px; }#doa-admin-panel .mr-30, .doa-portal .mr-30{
+  margin-right: 30px; }#doa-admin-panel .mr-35, .doa-portal .mr-35{
+  margin-right: 35px; }#doa-admin-panel .mr-40, .doa-portal .mr-40{
+  margin-right: 40px; }#doa-admin-panel .mr-45, .doa-portal .mr-45{
+  margin-right: 45px; }#doa-admin-panel .mr-50, .doa-portal .mr-50{
+  margin-right: 50px; }#doa-admin-panel .mr-55, .doa-portal .mr-55{
+  margin-right: 55px; }#doa-admin-panel .mr-60, .doa-portal .mr-60{
+  margin-right: 60px; }#doa-admin-panel .mr-65, .doa-portal .mr-65{
+  margin-right: 65px; }#doa-admin-panel .mr-70, .doa-portal .mr-70{
+  margin-right: 70px; }#doa-admin-panel .mr-75, .doa-portal .mr-75{
+  margin-right: 75px; }#doa-admin-panel .mr-80, .doa-portal .mr-80{
+  margin-right: 80px; }#doa-admin-panel .mr-85, .doa-portal .mr-85{
+  margin-right: 85px; }#doa-admin-panel .mr-90, .doa-portal .mr-90{
+  margin-right: 90px; }#doa-admin-panel .mr-95, .doa-portal .mr-95{
+  margin-right: 95px; }#doa-admin-panel .mr-100, .doa-portal .mr-100{
+  margin-right: 100px; }#doa-admin-panel .mr-105, .doa-portal .mr-105{
+  margin-right: 105px; }#doa-admin-panel .mr-110, .doa-portal .mr-110{
+  margin-right: 110px; }#doa-admin-panel .mr-115, .doa-portal .mr-115{
+  margin-right: 115px; }#doa-admin-panel .mr-120, .doa-portal .mr-120{
+  margin-right: 120px; }#doa-admin-panel .mr-125, .doa-portal .mr-125{
+  margin-right: 125px; }#doa-admin-panel .mr-130, .doa-portal .mr-130{
+  margin-right: 130px; }#doa-admin-panel .mr-135, .doa-portal .mr-135{
+  margin-right: 135px; }#doa-admin-panel .mr-140, .doa-portal .mr-140{
+  margin-right: 140px; }#doa-admin-panel .mr-145, .doa-portal .mr-145{
+  margin-right: 145px; }#doa-admin-panel .mr-150, .doa-portal .mr-150{
+  margin-right: 150px; }#doa-admin-panel .mr-155, .doa-portal .mr-155{
+  margin-right: 155px; }#doa-admin-panel .mr-160, .doa-portal .mr-160{
+  margin-right: 160px; }#doa-admin-panel .mr-165, .doa-portal .mr-165{
+  margin-right: 165px; }#doa-admin-panel .mr-170, .doa-portal .mr-170{
+  margin-right: 170px; }#doa-admin-panel .mr-175, .doa-portal .mr-175{
+  margin-right: 175px; }#doa-admin-panel .mr-180, .doa-portal .mr-180{
+  margin-right: 180px; }#doa-admin-panel .mr-185, .doa-portal .mr-185{
+  margin-right: 185px; }#doa-admin-panel .mr-190, .doa-portal .mr-190{
+  margin-right: 190px; }#doa-admin-panel .mr-195, .doa-portal .mr-195{
+  margin-right: 195px; }#doa-admin-panel .mr-200, .doa-portal .mr-200{
+  margin-right: 200px; }#doa-admin-panel .mr-205, .doa-portal .mr-205{
+  margin-right: 205px;
+}#doa-admin-panel .mr-210, .doa-portal .mr-210{
+  margin-right: 210px;
+}#doa-admin-panel .mr-215, .doa-portal .mr-215{
+  margin-right: 215px;
+}#doa-admin-panel .mr-220, .doa-portal .mr-220{
+  margin-right: 220px;
+}#doa-admin-panel .mr-225, .doa-portal .mr-225{
+  margin-right: 225px;
+}#doa-admin-panel .mr-230, .doa-portal .mr-230{
+  margin-right: 230px;
+}#doa-admin-panel .mr-235, .doa-portal .mr-235{
+  margin-right: 235px;
+}#doa-admin-panel .mr-240, .doa-portal .mr-240{
+  margin-right: 240px;
+}#doa-admin-panel .mr-245, .doa-portal .mr-245{
+  margin-right: 245px;
+}#doa-admin-panel .mr-250, .doa-portal .mr-250{
+  margin-right: 250px;
+}#doa-admin-panel .mr-255, .doa-portal .mr-255{
+  margin-right: 255px;
+}#doa-admin-panel .mr-260, .doa-portal .mr-260{
+  margin-right: 260px;
+}#doa-admin-panel .mr-265, .doa-portal .mr-265{
+  margin-right: 265px;
+}#doa-admin-panel .mr-270, .doa-portal .mr-270{
+  margin-right: 270px;
+}#doa-admin-panel .mr-275, .doa-portal .mr-275{
+  margin-right: 275px;
+}#doa-admin-panel .mr-280, .doa-portal .mr-280{
+  margin-right: 280px;
+}#doa-admin-panel .mr-285, .doa-portal .mr-285{
+  margin-right: 285px;
+}#doa-admin-panel .mr-290, .doa-portal .mr-290{
+  margin-right: 290px;
+}#doa-admin-panel .mr-295, .doa-portal .mr-295{
+  margin-right: 295px;
+}#doa-admin-panel .mr-300, .doa-portal .mr-300{
+  margin-right: 300px;
+}#doa-admin-panel .pt-5, .doa-portal .pt-5{
+  padding-top: 5px; }#doa-admin-panel .pt-10, .doa-portal .pt-10{
+  padding-top: 10px; }#doa-admin-panel .pt-15, .doa-portal .pt-15{
+  padding-top: 15px; }#doa-admin-panel .pt-20, .doa-portal .pt-20{
+  padding-top: 20px; }#doa-admin-panel .pt-25, .doa-portal .pt-25{
+  padding-top: 25px; }#doa-admin-panel .pt-30, .doa-portal .pt-30{
+  padding-top: 30px; }#doa-admin-panel .pt-35, .doa-portal .pt-35{
+  padding-top: 35px; }#doa-admin-panel .pt-40, .doa-portal .pt-40{
+  padding-top: 40px; }#doa-admin-panel .pt-45, .doa-portal .pt-45{
+  padding-top: 45px; }#doa-admin-panel .pt-50, .doa-portal .pt-50{
+  padding-top: 50px; }#doa-admin-panel .pt-55, .doa-portal .pt-55{
+  padding-top: 55px; }#doa-admin-panel .pt-60, .doa-portal .pt-60{
+  padding-top: 60px; }#doa-admin-panel .pt-65, .doa-portal .pt-65{
+  padding-top: 65px; }#doa-admin-panel .pt-70, .doa-portal .pt-70{
+  padding-top: 70px; }#doa-admin-panel .pt-75, .doa-portal .pt-75{
+  padding-top: 75px; }#doa-admin-panel .pt-80, .doa-portal .pt-80{
+  padding-top: 80px; }#doa-admin-panel .pt-85, .doa-portal .pt-85{
+  padding-top: 85px; }#doa-admin-panel .pt-90, .doa-portal .pt-90{
+  padding-top: 90px; }#doa-admin-panel .pt-95, .doa-portal .pt-95{
+  padding-top: 95px; }#doa-admin-panel .pt-100, .doa-portal .pt-100{
+  padding-top: 100px; }#doa-admin-panel .pt-105, .doa-portal .pt-105{
+  padding-top: 105px; }#doa-admin-panel .pt-110, .doa-portal .pt-110{
+  padding-top: 110px; }#doa-admin-panel .pt-115, .doa-portal .pt-115{
+  padding-top: 115px; }#doa-admin-panel .pt-120, .doa-portal .pt-120{
+  padding-top: 120px; }#doa-admin-panel .pt-125, .doa-portal .pt-125{
+  padding-top: 125px; }#doa-admin-panel .pt-130, .doa-portal .pt-130{
+  padding-top: 130px; }#doa-admin-panel .pt-135, .doa-portal .pt-135{
+  padding-top: 135px; }#doa-admin-panel .pt-140, .doa-portal .pt-140{
+  padding-top: 140px; }#doa-admin-panel .pt-145, .doa-portal .pt-145{
+  padding-top: 145px; }#doa-admin-panel .pt-150, .doa-portal .pt-150{
+  padding-top: 150px; }#doa-admin-panel .pt-155, .doa-portal .pt-155{
+  padding-top: 155px; }#doa-admin-panel .pt-160, .doa-portal .pt-160{
+  padding-top: 160px; }#doa-admin-panel .pt-165, .doa-portal .pt-165{
+  padding-top: 165px; }#doa-admin-panel .pt-170, .doa-portal .pt-170{
+  padding-top: 170px; }#doa-admin-panel .pt-175, .doa-portal .pt-175{
+  padding-top: 175px; }#doa-admin-panel .pt-180, .doa-portal .pt-180{
+  padding-top: 180px; }#doa-admin-panel .pt-185, .doa-portal .pt-185{
+  padding-top: 185px; }#doa-admin-panel .pt-190, .doa-portal .pt-190{
+  padding-top: 190px; }#doa-admin-panel .pt-195, .doa-portal .pt-195{
+  padding-top: 195px; }#doa-admin-panel .pt-200, .doa-portal .pt-200{
+  padding-top: 200px; }#doa-admin-panel .pt-205, .doa-portal .pt-205{
+  padding-top: 205px; }#doa-admin-panel .pt-210, .doa-portal .pt-210{
+  padding-top: 210px; }#doa-admin-panel .pt-215, .doa-portal .pt-215{
+  padding-top: 215px; }#doa-admin-panel .pt-220, .doa-portal .pt-220{
+  padding-top: 220px; }#doa-admin-panel .pt-225, .doa-portal .pt-225{
+  padding-top: 225px; }#doa-admin-panel .pt-230, .doa-portal .pt-230{
+  padding-top: 230px; }#doa-admin-panel .pt-235, .doa-portal .pt-235{
+  padding-top: 235px; }#doa-admin-panel .pt-240, .doa-portal .pt-240{
+  padding-top: 240px; }#doa-admin-panel .pt-245, .doa-portal .pt-245{
+  padding-top: 245px; }#doa-admin-panel .pt-250, .doa-portal .pt-250{
+  padding-top: 250px; }#doa-admin-panel .pt-255, .doa-portal .pt-255{
+  padding-top: 255px; }#doa-admin-panel .pt-260, .doa-portal .pt-260{
+  padding-top: 260px; }#doa-admin-panel .pt-265, .doa-portal .pt-265{
+  padding-top: 265px; }#doa-admin-panel .pt-270, .doa-portal .pt-270{
+  padding-top: 270px; }#doa-admin-panel .pt-275, .doa-portal .pt-275{
+  padding-top: 275px; }#doa-admin-panel .pt-280, .doa-portal .pt-280{
+  padding-top: 280px; }#doa-admin-panel .pt-285, .doa-portal .pt-285{
+  padding-top: 285px; }#doa-admin-panel .pt-290, .doa-portal .pt-290{
+  padding-top: 290px; }#doa-admin-panel .pt-295, .doa-portal .pt-295{
+  padding-top: 295px; }#doa-admin-panel .pt-300, .doa-portal .pt-300{
+  padding-top: 300px; }#doa-admin-panel .pb-5, .doa-portal .pb-5{
+  padding-bottom: 5px; }#doa-admin-panel .pb-10, .doa-portal .pb-10{
+  padding-bottom: 10px; }#doa-admin-panel .pb-15, .doa-portal .pb-15{
+  padding-bottom: 15px; }#doa-admin-panel .pb-20, .doa-portal .pb-20{
+  padding-bottom: 20px; }#doa-admin-panel .pb-25, .doa-portal .pb-25{
+  padding-bottom: 25px; }#doa-admin-panel .pb-30, .doa-portal .pb-30{
+  padding-bottom: 30px; }#doa-admin-panel .pb-35, .doa-portal .pb-35{
+  padding-bottom: 35px; }#doa-admin-panel .pb-40, .doa-portal .pb-40{
+  padding-bottom: 40px; }#doa-admin-panel .pb-45, .doa-portal .pb-45{
+  padding-bottom: 45px; }#doa-admin-panel .pb-50, .doa-portal .pb-50{
+  padding-bottom: 50px; }#doa-admin-panel .pb-55, .doa-portal .pb-55{
+  padding-bottom: 55px; }#doa-admin-panel .pb-60, .doa-portal .pb-60{
+  padding-bottom: 60px; }#doa-admin-panel .pb-65, .doa-portal .pb-65{
+  padding-bottom: 65px; }#doa-admin-panel .pb-70, .doa-portal .pb-70{
+  padding-bottom: 70px; }#doa-admin-panel .pb-75, .doa-portal .pb-75{
+  padding-bottom: 75px; }#doa-admin-panel .pb-80, .doa-portal .pb-80{
+  padding-bottom: 80px; }#doa-admin-panel .pb-85, .doa-portal .pb-85{
+  padding-bottom: 85px; }#doa-admin-panel .pb-90, .doa-portal .pb-90{
+  padding-bottom: 90px; }#doa-admin-panel .pb-95, .doa-portal .pb-95{
+  padding-bottom: 95px; }#doa-admin-panel .pb-100, .doa-portal .pb-100{
+  padding-bottom: 100px; }#doa-admin-panel .pb-105, .doa-portal .pb-105{
+  padding-bottom: 105px; }#doa-admin-panel .pb-110, .doa-portal .pb-110{
+  padding-bottom: 110px; }#doa-admin-panel .pb-115, .doa-portal .pb-115{
+  padding-bottom: 115px; }#doa-admin-panel .pb-120, .doa-portal .pb-120{
+  padding-bottom: 120px; }#doa-admin-panel .pb-125, .doa-portal .pb-125{
+  padding-bottom: 125px; }#doa-admin-panel .pb-130, .doa-portal .pb-130{
+  padding-bottom: 130px; }#doa-admin-panel .pb-135, .doa-portal .pb-135{
+  padding-bottom: 135px; }#doa-admin-panel .pb-140, .doa-portal .pb-140{
+  padding-bottom: 140px; }#doa-admin-panel .pb-145, .doa-portal .pb-145{
+  padding-bottom: 145px; }#doa-admin-panel .pb-150, .doa-portal .pb-150{
+  padding-bottom: 150px; }#doa-admin-panel .pb-155, .doa-portal .pb-155{
+  padding-bottom: 155px; }#doa-admin-panel .pb-160, .doa-portal .pb-160{
+  padding-bottom: 160px; }#doa-admin-panel .pb-165, .doa-portal .pb-165{
+  padding-bottom: 165px; }#doa-admin-panel .pb-170, .doa-portal .pb-170{
+  padding-bottom: 170px; }#doa-admin-panel .pb-175, .doa-portal .pb-175{
+  padding-bottom: 175px; }#doa-admin-panel .pb-180, .doa-portal .pb-180{
+  padding-bottom: 180px; }#doa-admin-panel .pb-185, .doa-portal .pb-185{
+  padding-bottom: 185px; }#doa-admin-panel .pb-190, .doa-portal .pb-190{
+  padding-bottom: 190px; }#doa-admin-panel .pb-195, .doa-portal .pb-195{
+  padding-bottom: 195px; }#doa-admin-panel .pb-200, .doa-portal .pb-200{
+  padding-bottom: 200px; }#doa-admin-panel .pb-205, .doa-portal .pb-205{
+  padding-bottom: 205px; }#doa-admin-panel .pb-210, .doa-portal .pb-210{
+  padding-bottom: 210px; }#doa-admin-panel .pb-215, .doa-portal .pb-215{
+  padding-bottom: 215px; }#doa-admin-panel .pb-220, .doa-portal .pb-220{
+  padding-bottom: 220px; }#doa-admin-panel .pb-225, .doa-portal .pb-225{
+  padding-bottom: 225px; }#doa-admin-panel .pb-230, .doa-portal .pb-230{
+  padding-bottom: 230px; }#doa-admin-panel .pb-235, .doa-portal .pb-235{
+  padding-bottom: 235px; }#doa-admin-panel .pb-240, .doa-portal .pb-240{
+  padding-bottom: 240px; }#doa-admin-panel .pb-245, .doa-portal .pb-245{
+  padding-bottom: 245px; }#doa-admin-panel .pb-250, .doa-portal .pb-250{
+  padding-bottom: 250px; }#doa-admin-panel .pb-255, .doa-portal .pb-255{
+  padding-bottom: 255px; }#doa-admin-panel .pb-260, .doa-portal .pb-260{
+  padding-bottom: 260px; }#doa-admin-panel .pb-265, .doa-portal .pb-265{
+  padding-bottom: 265px; }#doa-admin-panel .pb-270, .doa-portal .pb-270{
+  padding-bottom: 270px; }#doa-admin-panel .pb-275, .doa-portal .pb-275{
+  padding-bottom: 275px; }#doa-admin-panel .pb-280, .doa-portal .pb-280{
+  padding-bottom: 280px; }#doa-admin-panel .pb-285, .doa-portal .pb-285{
+  padding-bottom: 285px; }#doa-admin-panel .pb-290, .doa-portal .pb-290{
+  padding-bottom: 290px; }#doa-admin-panel .pb-295, .doa-portal .pb-295{
+  padding-bottom: 295px; }#doa-admin-panel .pb-300, .doa-portal .pb-300{
+  padding-bottom: 300px; }#doa-admin-panel .pl-5, .doa-portal .pl-5{
+  padding-left: 5px; }#doa-admin-panel .pl-10, .doa-portal .pl-10{
+  padding-left: 10px; }#doa-admin-panel .pl-15, .doa-portal .pl-15{
+  padding-left: 15px; }#doa-admin-panel .pl-20, .doa-portal .pl-20{
+  padding-left: 20px; }#doa-admin-panel .pl-25, .doa-portal .pl-25{
+  padding-left: 25px; }#doa-admin-panel .pl-30, .doa-portal .pl-30{
+  padding-left: 30px; }#doa-admin-panel .pl-35, .doa-portal .pl-35{
+  padding-left: 35px; }#doa-admin-panel .pl-40, .doa-portal .pl-40{
+  padding-left: 40px; }#doa-admin-panel .pl-45, .doa-portal .pl-45{
+  padding-left: 45px; }#doa-admin-panel .pl-50, .doa-portal .pl-50{
+  padding-left: 50px; }#doa-admin-panel .pl-55, .doa-portal .pl-55{
+  padding-left: 55px; }#doa-admin-panel .pl-60, .doa-portal .pl-60{
+  padding-left: 60px; }#doa-admin-panel .pl-65, .doa-portal .pl-65{
+  padding-left: 65px; }#doa-admin-panel .pl-70, .doa-portal .pl-70{
+  padding-left: 70px; }#doa-admin-panel .pl-75, .doa-portal .pl-75{
+  padding-left: 75px; }#doa-admin-panel .pl-80, .doa-portal .pl-80{
+  padding-left: 80px; }#doa-admin-panel .pl-85, .doa-portal .pl-85{
+  padding-left: 85px; }#doa-admin-panel .pl-90, .doa-portal .pl-90{
+  padding-left: 90px; }#doa-admin-panel .pl-95, .doa-portal .pl-95{
+  padding-left: 95px; }#doa-admin-panel .pl-100, .doa-portal .pl-100{
+  padding-left: 100px; }#doa-admin-panel .pl-105, .doa-portal .pl-105{
+  padding-left: 105px; }#doa-admin-panel .pl-110, .doa-portal .pl-110{
+  padding-left: 110px; }#doa-admin-panel .pl-115, .doa-portal .pl-115{
+  padding-left: 115px; }#doa-admin-panel .pl-120, .doa-portal .pl-120{
+  padding-left: 120px; }#doa-admin-panel .pl-125, .doa-portal .pl-125{
+  padding-left: 125px; }#doa-admin-panel .pl-130, .doa-portal .pl-130{
+  padding-left: 130px; }#doa-admin-panel .pl-135, .doa-portal .pl-135{
+  padding-left: 135px; }#doa-admin-panel .pl-140, .doa-portal .pl-140{
+  padding-left: 140px; }#doa-admin-panel .pl-145, .doa-portal .pl-145{
+  padding-left: 145px; }#doa-admin-panel .pl-150, .doa-portal .pl-150{
+  padding-left: 150px; }#doa-admin-panel .pl-155, .doa-portal .pl-155{
+  padding-left: 155px; }#doa-admin-panel .pl-160, .doa-portal .pl-160{
+  padding-left: 160px; }#doa-admin-panel .pl-165, .doa-portal .pl-165{
+  padding-left: 165px; }#doa-admin-panel .pl-170, .doa-portal .pl-170{
+  padding-left: 170px; }#doa-admin-panel .pl-175, .doa-portal .pl-175{
+  padding-left: 175px; }#doa-admin-panel .pl-180, .doa-portal .pl-180{
+  padding-left: 180px; }#doa-admin-panel .pl-185, .doa-portal .pl-185{
+  padding-left: 185px; }#doa-admin-panel .pl-190, .doa-portal .pl-190{
+  padding-left: 190px; }#doa-admin-panel .pl-195, .doa-portal .pl-195{
+  padding-left: 195px; }#doa-admin-panel .pl-200, .doa-portal .pl-200{
+  padding-left: 200px; }#doa-admin-panel .pl-205, .doa-portal .pl-205{
+  padding-left: 205px; }#doa-admin-panel .pl-210, .doa-portal .pl-210{
+  padding-left: 210px; }#doa-admin-panel .pl-215, .doa-portal .pl-215{
+  padding-left: 215px; }#doa-admin-panel .pl-220, .doa-portal .pl-220{
+  padding-left: 220px; }#doa-admin-panel .pl-225, .doa-portal .pl-225{
+  padding-left: 225px; }#doa-admin-panel .pl-230, .doa-portal .pl-230{
+  padding-left: 230px; }#doa-admin-panel .pl-235, .doa-portal .pl-235{
+  padding-left: 235px; }#doa-admin-panel .pl-240, .doa-portal .pl-240{
+  padding-left: 240px; }#doa-admin-panel .pl-245, .doa-portal .pl-245{
+  padding-left: 245px; }#doa-admin-panel .pl-250, .doa-portal .pl-250{
+  padding-left: 250px; }#doa-admin-panel .pl-255, .doa-portal .pl-255{
+  padding-left: 255px; }#doa-admin-panel .pl-260, .doa-portal .pl-260{
+  padding-left: 260px; }#doa-admin-panel .pl-265, .doa-portal .pl-265{
+  padding-left: 265px; }#doa-admin-panel .pl-270, .doa-portal .pl-270{
+  padding-left: 270px; }#doa-admin-panel .pl-275, .doa-portal .pl-275{
+  padding-left: 275px; }#doa-admin-panel .pl-280, .doa-portal .pl-280{
+  padding-left: 280px; }#doa-admin-panel .pl-285, .doa-portal .pl-285{
+  padding-left: 285px; }#doa-admin-panel .pl-290, .doa-portal .pl-290{
+  padding-left: 290px; }#doa-admin-panel .pl-295, .doa-portal .pl-295{
+  padding-left: 295px; }#doa-admin-panel .pl-300, .doa-portal .pl-300{
+  padding-left: 300px; }#doa-admin-panel .pr-5, .doa-portal .pr-5{
+  padding-right: 5px; }#doa-admin-panel .pr-10, .doa-portal .pr-10{
+  padding-right: 10px; }#doa-admin-panel .pr-15, .doa-portal .pr-15{
+  padding-right: 15px; }#doa-admin-panel .pr-20, .doa-portal .pr-20{
+  padding-right: 20px; }#doa-admin-panel .pr-25, .doa-portal .pr-25{
+  padding-right: 25px; }#doa-admin-panel .pr-30, .doa-portal .pr-30{
+  padding-right: 30px; }#doa-admin-panel .pr-35, .doa-portal .pr-35{
+  padding-right: 35px; }#doa-admin-panel .pr-40, .doa-portal .pr-40{
+  padding-right: 40px; }#doa-admin-panel .pr-45, .doa-portal .pr-45{
+  padding-right: 45px; }#doa-admin-panel .pr-50, .doa-portal .pr-50{
+  padding-right: 50px; }#doa-admin-panel .pr-55, .doa-portal .pr-55{
+  padding-right: 55px; }#doa-admin-panel .pr-60, .doa-portal .pr-60{
+  padding-right: 60px; }#doa-admin-panel .pr-65, .doa-portal .pr-65{
+  padding-right: 65px; }#doa-admin-panel .pr-70, .doa-portal .pr-70{
+  padding-right: 70px; }#doa-admin-panel .pr-75, .doa-portal .pr-75{
+  padding-right: 75px; }#doa-admin-panel .pr-80, .doa-portal .pr-80{
+  padding-right: 80px; }#doa-admin-panel .pr-85, .doa-portal .pr-85{
+  padding-right: 85px; }#doa-admin-panel .pr-90, .doa-portal .pr-90{
+  padding-right: 90px; }#doa-admin-panel .pr-95, .doa-portal .pr-95{
+  padding-right: 95px; }#doa-admin-panel .pr-100, .doa-portal .pr-100{
+  padding-right: 100px; }#doa-admin-panel .pr-105, .doa-portal .pr-105{
+  padding-right: 105px; }#doa-admin-panel .pr-110, .doa-portal .pr-110{
+  padding-right: 110px; }#doa-admin-panel .pr-115, .doa-portal .pr-115{
+  padding-right: 115px; }#doa-admin-panel .pr-120, .doa-portal .pr-120{
+  padding-right: 120px; }#doa-admin-panel .pr-125, .doa-portal .pr-125{
+  padding-right: 125px; }#doa-admin-panel .pr-130, .doa-portal .pr-130{
+  padding-right: 130px; }#doa-admin-panel .pr-135, .doa-portal .pr-135{
+  padding-right: 135px; }#doa-admin-panel .pr-140, .doa-portal .pr-140{
+  padding-right: 140px; }#doa-admin-panel .pr-145, .doa-portal .pr-145{
+  padding-right: 145px; }#doa-admin-panel .pr-150, .doa-portal .pr-150{
+  padding-right: 150px; }#doa-admin-panel .pr-155, .doa-portal .pr-155{
+  padding-right: 155px; }#doa-admin-panel .pr-160, .doa-portal .pr-160{
+  padding-right: 160px; }#doa-admin-panel .pr-165, .doa-portal .pr-165{
+  padding-right: 165px; }#doa-admin-panel .pr-170, .doa-portal .pr-170{
+  padding-right: 170px; }#doa-admin-panel .pr-175, .doa-portal .pr-175{
+  padding-right: 175px; }#doa-admin-panel .pr-180, .doa-portal .pr-180{
+  padding-right: 180px; }#doa-admin-panel .pr-185, .doa-portal .pr-185{
+  padding-right: 185px; }#doa-admin-panel .pr-190, .doa-portal .pr-190{
+  padding-right: 190px; }#doa-admin-panel .pr-195, .doa-portal .pr-195{
+  padding-right: 195px; }#doa-admin-panel .pr-200, .doa-portal .pr-200{
+  padding-right: 200px; }#doa-admin-panel .pr-205, .doa-portal .pr-205{
+  padding-right: 205px; }#doa-admin-panel .pr-210, .doa-portal .pr-210{
+  padding-right: 210px; }#doa-admin-panel .pr-215, .doa-portal .pr-215{
+  padding-right: 215px; }#doa-admin-panel .pr-220, .doa-portal .pr-220{
+  padding-right: 220px; }#doa-admin-panel .pr-225, .doa-portal .pr-225{
+  padding-right: 225px; }#doa-admin-panel .pr-230, .doa-portal .pr-230{
+  padding-right: 230px; }#doa-admin-panel .pr-235, .doa-portal .pr-235{
+  padding-right: 235px; }#doa-admin-panel .pr-240, .doa-portal .pr-240{
+  padding-right: 240px; }#doa-admin-panel .pr-245, .doa-portal .pr-245{
+  padding-right: 245px; }#doa-admin-panel .pr-250, .doa-portal .pr-250{
+  padding-right: 250px; }#doa-admin-panel .pr-255, .doa-portal .pr-255{
+  padding-right: 255px; }#doa-admin-panel .pr-260, .doa-portal .pr-260{
+  padding-right: 260px; }#doa-admin-panel .pr-265, .doa-portal .pr-265{
+  padding-right: 265px; }#doa-admin-panel .pr-270, .doa-portal .pr-270{
+  padding-right: 270px; }#doa-admin-panel .pr-275, .doa-portal .pr-275{
+  padding-right: 275px; }#doa-admin-panel .pr-280, .doa-portal .pr-280{
+  padding-right: 280px; }#doa-admin-panel .pr-285, .doa-portal .pr-285{
+  padding-right: 285px; }#doa-admin-panel .pr-290, .doa-portal .pr-290{
+  padding-right: 290px; }#doa-admin-panel .pr-295, .doa-portal .pr-295{
+  padding-right: 295px; }#doa-admin-panel .pr-300, .doa-portal .pr-300{
+  padding-right: 300px; }

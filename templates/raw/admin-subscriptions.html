@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Subscriptions — Dr Organics Academy Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body dro-admin-body">
+
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+    <div class="dro-dashboard-wrap">
+
+        <aside class="dro-dashboard-sidebar dro-admin-sidebar" id="dro-dashboard-sidebar">
+            <div class="dro-admin-sidebar-label"><i class="fas fa-shield-alt"></i> Admin Panel</div>
+            <nav class="dro-sidebar-nav">
+                <a href="admin-dashboard.html"><i class="fas fa-th-large"></i><span>Overview</span></a>
+                <a href="admin-upload-video.html"><i class="fas fa-cloud-upload-alt"></i><span>Upload Video</span></a>
+                <a href="admin-video-library.html"><i class="fas fa-play-circle"></i><span>Video Library</span></a>
+                <a href="admin-videos.html"><i class="fas fa-video"></i><span>Manage Videos</span></a>
+                <a href="admin-comments.html"><i class="fas fa-comments"></i><span>Comments</span><span class="dro-sidebar-count">3</span></a>
+                <a href="admin-members.html"><i class="fas fa-users"></i><span>Members</span></a>
+                <a href="admin-subscriptions.html" class="active"><i class="fas fa-receipt"></i><span>Subscriptions</span></a>
+                <a href="admin-notifications.html"><i class="fas fa-bullhorn"></i><span>Notifications</span></a>
+                <a href="admin-profile.html"><i class="fas fa-user"></i><span>My Profile</span></a>
+                <a href="login.html" class="dro-sidebar-logout"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a>
+            </nav>
+        </aside>
+
+        <div class="dro-dashboard-content-col">
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="admin-dashboard.html" class="dro-topbar-logo"><img src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png" alt="Dr Organics Academy"></a>
+                <div class="dro-topbar-actions">
+                    <span class="dro-admin-topbar-badge d-none d-md-inline">Administrator</span>
+
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-admin-notify-toggle" aria-label="Notifications" aria-expanded="false">
+                            <i class="far fa-bell"></i>
+                            <span class="dro-topbar-notify-badge">3</span>
+                        </button>
+                        <div class="dro-notify-dropdown" id="dro-admin-notify-dropdown">
+                            <div class="dro-notify-dropdown-head">
+                                <h4>Admin Alerts</h4>
+                                <span class="dro-notify-dropdown-count">3 new</span>
+                            </div>
+                            <div class="dro-notify-dropdown-body">
+                                <a href="admin-comments.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-orange"><i class="fas fa-comments"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text"><strong>3 comments</strong> need moderation</p>
+                                        <span class="dro-notif-time">2 hours ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-members.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green"><i class="fas fa-user-plus"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New member signup: <strong>David Khan</strong></p>
+                                        <span class="dro-notif-time">1 day ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-subscriptions.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-red"><i class="fas fa-exclamation-circle"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Failed payment from <strong>David Khan</strong></p>
+                                        <span class="dro-notif-time">2 days ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-subscriptions.html" class="dro-notification-item">
+                                    <div class="dro-notif-icon dro-notif-grey"><i class="fas fa-credit-card"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New subscription: <strong>Emma Wilson</strong></p>
+                                        <span class="dro-notif-time">3 days ago</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="dro-notify-dropdown-foot">
+                                <a href="admin-notifications.html">Send notification to members</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="admin-profile.html" class="dro-topbar-user"><span class="dro-topbar-avatar dro-admin-avatar" id="dro-admin-topbar-avatar">DO</span><span class="dro-topbar-name d-none d-sm-inline" id="dro-admin-topbar-name">Dr Organics Admin</span></a>
+                </div>
+            </header>
+
+            <main class="dro-dashboard-main">
+                <div class="dro-page-header">
+                    <h2 class="dro-page-title">Subscriptions &amp; Revenue</h2>
+                    <p class="dro-page-sub">Track payments, failed transactions and subscription revenue.</p>
+                </div>
+
+                <div class="row dro-stats-row">
+                    <div class="col-md-4 col-12">
+                        <div class="dro-stat-card">
+                            <div class="dro-stat-icon-wrap"><i class="fas fa-pound-sign dro-stat-icon-inner"></i></div>
+                            <div class="dro-stat-num">&pound;590</div>
+                            <div class="dro-stat-lbl">Revenue This Month</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-12">
+                        <div class="dro-stat-card">
+                            <div class="dro-stat-icon-wrap"><i class="fas fa-check-circle dro-stat-icon-inner"></i></div>
+                            <div class="dro-stat-num">118</div>
+                            <div class="dro-stat-lbl">Active Subscriptions</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-12">
+                        <div class="dro-stat-card">
+                            <div class="dro-stat-icon-wrap"><i class="fas fa-times-circle dro-stat-icon-inner"></i></div>
+                            <div class="dro-stat-num">4</div>
+                            <div class="dro-stat-lbl">Failed Payments</div>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="dro-admin-panel">
+                    <div class="dro-admin-table-head">
+                        <h3 class="dro-panel-label"><i class="fas fa-receipt mr-2"></i>Transaction History</h3>
+                        <span class="dro-admin-table-count">Last 30 days</span>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table dro-admin-table">
+                            <thead><tr><th>Member</th><th>Plan</th><th>Amount</th><th>Date</th><th>Status</th></tr></thead>
+                            <tbody>
+                                <tr>
+                                    <td data-label="Member"><strong>Sarah Mitchell</strong></td>
+                                    <td data-label="Plan">Academy Monthly</td>
+                                    <td data-label="Amount">&pound;5.00</td>
+                                    <td data-label="Date">14 Jun 2026</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Member"><strong>James Porter</strong></td>
+                                    <td data-label="Plan">Academy Monthly</td>
+                                    <td data-label="Amount">&pound;5.00</td>
+                                    <td data-label="Date">12 Jun 2026</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Member"><strong>Tom Bradley</strong></td>
+                                    <td data-label="Plan">Academy Monthly</td>
+                                    <td data-label="Amount">&pound;5.00</td>
+                                    <td data-label="Date">10 Jun 2026</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Member"><strong>David Khan</strong></td>
+                                    <td data-label="Plan">Academy Monthly</td>
+                                    <td data-label="Amount">&pound;5.00</td>
+                                    <td data-label="Date">10 Jun 2026</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-failed">Failed</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Member"><strong>Lisa Morgan</strong></td>
+                                    <td data-label="Plan">Academy Monthly</td>
+                                    <td data-label="Amount">&pound;5.00</td>
+                                    <td data-label="Date">28 May 2026</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Member"><strong>Emma Richards</strong></td>
+                                    <td data-label="Plan">Academy Monthly</td>
+                                    <td data-label="Amount">&pound;5.00</td>
+                                    <td data-label="Date">15 May 2026</td>
+                                    <td data-label="Status"><span class="dro-status-badge dro-status-refunded">Refunded</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/membership.js"></script>
+</body>
+</html>

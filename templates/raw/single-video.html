@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>How to Make Living Soil — Dr Organics Academy</title>
+
+    <!--====== Google Fonts ======-->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!--====== Bootstrap 4 CSS ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!--====== Font Awesome ======-->
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <!--====== Gadden Default CSS ======-->
+    <link rel="stylesheet" href="assets/css/default.css">
+    <!--====== Gadden Main CSS ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!--====== Dr Organics Membership CSS ======-->
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body">
+
+    <!--====== Mobile Sidebar Overlay ======-->
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+
+    <div class="dro-dashboard-wrap">
+
+        <!--====== Sidebar ======-->
+        <aside class="dro-dashboard-sidebar" id="dro-dashboard-sidebar">
+
+            <nav class="dro-sidebar-nav">
+                <a href="dashboard.html">
+                    <i class="fas fa-th-large"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="video-library.html" class="active">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Video Library</span>
+                </a>
+                <a href="notifications.html">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                    <span class="dro-sidebar-count">2</span>
+                </a>
+                <a href="profile.html">
+                    <i class="fas fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+                <a href="subscription-manage.html">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Subscription</span>
+                </a>
+                <a href="login.html" class="dro-sidebar-logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </nav>
+
+        </aside><!--====== End Sidebar ======-->
+
+
+        <!--====== Main Column ======-->
+        <div class="dro-dashboard-content-col">
+
+            <!--====== Top Header Bar ======-->
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="dashboard.html" class="dro-topbar-logo">
+                    <img
+                        src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png"
+                        alt="Dr Organics Academy"
+                    >
+                </a>
+
+                <div class="dro-topbar-actions">
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-notify-toggle" aria-label="Notifications" aria-expanded="false">
+                            <i class="far fa-bell"></i>
+                            <span class="dro-topbar-notify-badge">2</span>
+                        </button>
+
+                        <div class="dro-notify-dropdown" id="dro-notify-dropdown">
+                            <div class="dro-notify-dropdown-head">
+                                <h4>Notifications</h4>
+                                <span class="dro-notify-dropdown-count">2 new</span>
+                            </div>
+                            <div class="dro-notify-dropdown-body">
+                                <div class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green">
+                                        <i class="fas fa-video"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New video: <strong>Building Your First Living Soil Bed</strong></p>
+                                        <span class="dro-notif-time">2 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green">
+                                        <i class="fas fa-bullhorn"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Spring growing season guide is now available.</p>
+                                        <span class="dro-notif-time">5 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="dro-notification-item">
+                                    <div class="dro-notif-icon dro-notif-grey">
+                                        <i class="fas fa-receipt"></i>
+                                    </div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Payment confirmed — membership renewed.</p>
+                                        <span class="dro-notif-time">2 weeks ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dro-notify-dropdown-foot">
+                                <a href="notifications.html">View all notifications</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="profile.html" class="dro-topbar-user">
+                        <span class="dro-topbar-avatar">SM</span>
+                        <span class="dro-topbar-name d-none d-sm-inline">Sarah Mitchell</span>
+                    </a>
+                </div>
+            </header><!--====== End Topbar ======-->
+
+
+            <!--====== Main Content ======-->
+            <main class="dro-dashboard-main">
+
+                <!--== Back Link ==-->
+                <div class="dro-video-back">
+                    <a href="video-library.html" class="dro-video-back-link">
+                        <i class="fas fa-arrow-left"></i> Back to Video Library
+                    </a>
+                </div>
+
+                <div class="row">
+
+                    <!-- ===================== LEFT: Video + Comments ===================== -->
+                    <div class="col-lg-8 col-12">
+
+                        <!--== Video Player ==-->
+                        <div class="dro-video-player-wrap">
+                            <div class="dro-video-player" id="dro-video-player">
+                                <img
+                                    src="https://img.youtube.com/vi/yRZXQK6vNOM/maxresdefault.jpg"
+                                    alt="How to Make Living Soil for Your Garden"
+                                    class="dro-video-player-poster"
+                                    id="dro-video-poster"
+                                >
+                                <button type="button" class="dro-video-player-play" id="dro-video-play-btn" aria-label="Play video">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                                <div class="dro-video-player-embed dro-video-embed-hidden" id="dro-video-embed">
+                                    <iframe
+                                        src=""
+                                        data-src="https://www.youtube.com/embed/yRZXQK6vNOM?autoplay=1&rel=0"
+                                        title="How to Make Living Soil for Your Garden"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen
+                                    ></iframe>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--== Video Info ==-->
+                        <div class="dro-video-info-panel">
+                            <span class="dro-video-cat dro-cat-green">Grow Guides</span>
+                            <h1 class="dro-video-page-title">How to Make Living Soil for Your Garden</h1>
+                            <div class="dro-video-page-meta">
+                                <span><i class="far fa-calendar-alt"></i> Published 12 June 2026</span>
+                                <span><i class="far fa-clock"></i> 14 min</span>
+                                <span id="dro-video-comment-count"><i class="far fa-comment"></i> 10 comments</span>
+                            </div>
+                            <div class="dro-video-engage-actions">
+                                <button type="button" class="dro-engage-btn" id="dro-video-like-btn">
+                                    <i class="far fa-thumbs-up"></i> <span id="dro-video-like-count">42</span> Likes
+                                </button>
+                                <span class="dro-engage-stat"><i class="far fa-eye"></i> <span id="dro-video-view-count">1,428</span> Views</span>
+                            </div>
+                        </div>
+
+                        <!--== Description ==-->
+                        <div class="dro-video-desc-panel">
+                            <h3 class="dro-panel-label">About this video</h3>
+                            <p>In this guide, we walk through the complete process of building a thriving living soil ecosystem from scratch. You will learn how to mix the right ratios of compost, peat, aeration and amendments, how to inoculate with beneficial microbes, and how to maintain moisture and biology throughout the grow cycle.</p>
+                            <p>Living soil is the foundation of every successful organic garden. Whether you are setting up your first bed or refining an existing mix, this video covers everything you need to get started with confidence.</p>
+                            <ul class="dro-video-topics">
+                                <li><i class="fas fa-check"></i> Base mix ratios and ingredient selection</li>
+                                <li><i class="fas fa-check"></i> Worm castings, compost and mineral amendments</li>
+                                <li><i class="fas fa-check"></i> Building and maintaining soil biology</li>
+                                <li><i class="fas fa-check"></i> Watering and top-dressing basics</li>
+                            </ul>
+                        </div>
+
+                        <!--== Comments ==-->
+                        <div class="dro-comments-panel">
+                            <h3 class="dro-panel-label">Comments <span class="dro-comment-count">(10)</span></h3>
+
+                            <form class="dro-comment-form" id="dro-comment-form">
+                                <div class="dro-comment-form-user">
+                                    <span class="dro-comment-avatar">SM</span>
+                                    <div class="dro-comment-form-fields">
+                                        <textarea class="form_control dro-comment-textarea" id="dro-comment-input" placeholder="Share your thoughts or ask a question..." rows="3" required></textarea>
+                                        <button type="submit" class="main-btn primary-btn dro-comment-submit">
+                                            <i class="fas fa-paper-plane mr-2"></i> Post Comment
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <div class="dro-comment-list" id="dro-comment-list">
+
+                                <!-- Comment 1 with replies -->
+                                <div class="dro-comment-item" data-comment-id="c1">
+                                    <span class="dro-comment-avatar">JP</span>
+                                    <div class="dro-comment-body">
+                                        <div class="dro-comment-head">
+                                            <strong>James Porter</strong>
+                                            <span>3 days ago</span>
+                                        </div>
+                                        <p>Brilliant breakdown of the base mix. I followed this exactly and my plants are the healthiest they have ever been.</p>
+                                        <div class="dro-comment-actions">
+                                            <button type="button" class="dro-comment-like-btn"><i class="far fa-thumbs-up"></i> <span>5</span></button>
+                                            <button type="button" class="dro-comment-reply-btn" data-target="reply-c1"><i class="fas fa-reply"></i> Reply</button>
+                                        </div>
+                                        <div class="dro-reply-form-wrap dro-reply-form-hidden" id="reply-c1">
+                                            <textarea class="form_control dro-reply-textarea" placeholder="Write a reply..." rows="2"></textarea>
+                                            <button type="button" class="main-btn primary-btn dro-post-reply-btn" data-parent="c1">Post Reply</button>
+                                        </div>
+                                        <div class="dro-comment-replies">
+                                            <div class="dro-comment-item dro-comment-reply">
+                                                <span class="dro-comment-avatar dro-avatar-green">DO</span>
+                                                <div class="dro-comment-body">
+                                                    <div class="dro-comment-head">
+                                                        <strong>Dr Organics</strong>
+                                                        <span>2 days ago</span>
+                                                    </div>
+                                                    <p>Glad it helped James! Worm castings make a huge difference in the first few weeks.</p>
+                                                    <div class="dro-comment-actions">
+                                                        <button type="button" class="dro-comment-like-btn dro-liked"><i class="fas fa-thumbs-up"></i> <span>3</span></button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="dro-comment-item dro-comment-reply">
+                                                <span class="dro-comment-avatar">JP</span>
+                                                <div class="dro-comment-body">
+                                                    <div class="dro-comment-head">
+                                                        <strong>James Porter</strong>
+                                                        <span>2 days ago</span>
+                                                    </div>
+                                                    <p>Thanks! Already planning my second bed using the same method.</p>
+                                                    <div class="dro-comment-actions">
+                                                        <button type="button" class="dro-comment-like-btn"><i class="far fa-thumbs-up"></i> <span>1</span></button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Comment 2 with reply -->
+                                <div class="dro-comment-item" data-comment-id="c2">
+                                    <span class="dro-comment-avatar dro-avatar-green">LM</span>
+                                    <div class="dro-comment-body">
+                                        <div class="dro-comment-head">
+                                            <strong>Lisa Morgan</strong>
+                                            <span>4 days ago</span>
+                                        </div>
+                                        <p>Can I use coco coir instead of peat in this mix? Trying to keep everything as sustainable as possible.</p>
+                                        <div class="dro-comment-actions">
+                                            <button type="button" class="dro-comment-like-btn"><i class="far fa-thumbs-up"></i> <span>2</span></button>
+                                            <button type="button" class="dro-comment-reply-btn" data-target="reply-c2"><i class="fas fa-reply"></i> Reply</button>
+                                        </div>
+                                        <div class="dro-reply-form-wrap dro-reply-form-hidden" id="reply-c2">
+                                            <textarea class="form_control dro-reply-textarea" placeholder="Write a reply..." rows="2"></textarea>
+                                            <button type="button" class="main-btn primary-btn dro-post-reply-btn" data-parent="c2">Post Reply</button>
+                                        </div>
+                                        <div class="dro-comment-replies">
+                                            <div class="dro-comment-item dro-comment-reply">
+                                                <span class="dro-comment-avatar dro-avatar-green">DO</span>
+                                                <div class="dro-comment-body">
+                                                    <div class="dro-comment-head">
+                                                        <strong>Dr Organics</strong>
+                                                        <span>3 days ago</span>
+                                                    </div>
+                                                    <p>Yes Lisa — coco coir works well. Just adjust watering as it dries out faster than peat.</p>
+                                                    <div class="dro-comment-actions">
+                                                        <button type="button" class="dro-comment-like-btn"><i class="far fa-thumbs-up"></i> <span>4</span></button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Comment 3 -->
+                                <div class="dro-comment-item" data-comment-id="c3">
+                                    <span class="dro-comment-avatar dro-avatar-orange">DK</span>
+                                    <div class="dro-comment-body">
+                                        <div class="dro-comment-head">
+                                            <strong>David Khan</strong>
+                                            <span>5 days ago</span>
+                                        </div>
+                                        <p>First time building living soil and this made it so straightforward. More videos on feeding schedules please!</p>
+                                        <div class="dro-comment-actions">
+                                            <button type="button" class="dro-comment-like-btn"><i class="far fa-thumbs-up"></i> <span>6</span></button>
+                                            <button type="button" class="dro-comment-reply-btn" data-target="reply-c3"><i class="fas fa-reply"></i> Reply</button>
+                                        </div>
+                                        <div class="dro-reply-form-wrap dro-reply-form-hidden" id="reply-c3">
+                                            <textarea class="form_control dro-reply-textarea" placeholder="Write a reply..." rows="2"></textarea>
+                                            <button type="button" class="main-btn primary-btn dro-post-reply-btn" data-parent="c3">Post Reply</button>
+                                        </div>
+                                        <div class="dro-comment-replies"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Comment 4 -->
+                                <div class="dro-comment-item" data-comment-id="c4">
+                                    <span class="dro-comment-avatar">ER</span>
+                                    <div class="dro-comment-body">
+                                        <div class="dro-comment-head">
+                                            <strong>Emma Richards</strong>
+                                            <span>1 week ago</span>
+                                        </div>
+                                        <p>The biology section really opened my eyes. Thank you Dr Organics team.</p>
+                                        <div class="dro-comment-actions">
+                                            <button type="button" class="dro-comment-like-btn"><i class="far fa-thumbs-up"></i> <span>3</span></button>
+                                            <button type="button" class="dro-comment-reply-btn" data-target="reply-c4"><i class="fas fa-reply"></i> Reply</button>
+                                        </div>
+                                        <div class="dro-reply-form-wrap dro-reply-form-hidden" id="reply-c4">
+                                            <textarea class="form_control dro-reply-textarea" placeholder="Write a reply..." rows="2"></textarea>
+                                            <button type="button" class="main-btn primary-btn dro-post-reply-btn" data-parent="c4">Post Reply</button>
+                                        </div>
+                                        <div class="dro-comment-replies"></div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div><!--====== End Left Column ======-->
+
+
+                    <!-- ===================== RIGHT: Related Videos ===================== -->
+                    <div class="col-lg-4 col-12">
+
+                        <div class="dro-related-panel">
+                            <h3 class="dro-panel-label">Related Videos</h3>
+
+                            <a href="single-video.html" class="dro-related-item">
+                                <div class="dro-related-thumb">
+                                    <img src="https://img.youtube.com/vi/d7Q33Z7mJ0Q/hqdefault.jpg" alt="Fixing Nutrient Deficiencies">
+                                    <span class="dro-video-duration">11:08</span>
+                                </div>
+                                <div class="dro-related-info">
+                                    <span class="dro-video-cat dro-cat-orange">Troubleshooting</span>
+                                    <h4>Fixing Nutrient Deficiencies in Organic Grows</h4>
+                                </div>
+                            </a>
+
+                            <a href="single-video.html" class="dro-related-item">
+                                <div class="dro-related-thumb">
+                                    <img src="https://img.youtube.com/vi/G4iLPljQjOo/hqdefault.jpg" alt="Organic Feeding Schedule">
+                                    <span class="dro-video-duration">22:45</span>
+                                </div>
+                                <div class="dro-related-info">
+                                    <span class="dro-video-cat dro-cat-blue">Feeding Schedules</span>
+                                    <h4>Week-by-Week Organic Feeding Schedule</h4>
+                                </div>
+                            </a>
+
+                            <a href="single-video.html" class="dro-related-item">
+                                <div class="dro-related-thumb">
+                                    <img src="https://img.youtube.com/vi/uH_xHEWFH1Q/hqdefault.jpg" alt="No-Till Living Soil Bed">
+                                    <span class="dro-video-duration">18:20</span>
+                                </div>
+                                <div class="dro-related-info">
+                                    <span class="dro-video-cat dro-cat-green">Grow Guides</span>
+                                    <h4>Building Your First No-Till Living Soil Bed</h4>
+                                </div>
+                            </a>
+
+                            <a href="single-video.html" class="dro-related-item">
+                                <div class="dro-related-thumb">
+                                    <img src="https://img.youtube.com/vi/jRkK7bq0XMo/hqdefault.jpg" alt="Compost Tea Brewing">
+                                    <span class="dro-video-duration">13:17</span>
+                                </div>
+                                <div class="dro-related-info">
+                                    <span class="dro-video-cat dro-cat-blue">Feeding Schedules</span>
+                                    <h4>Compost Tea Brewing for Organic Gardens</h4>
+                                </div>
+                            </a>
+
+                            <a href="video-library.html" class="dro-related-view-all">
+                                View all videos <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div><!--====== End Related Panel ======-->
+
+                    </div><!--====== End Right Column ======-->
+
+                </div><!--====== End Row ======-->
+
+            </main><!--====== End Main Content ======-->
+
+        </div><!--====== End Main Column ======-->
+
+    </div><!--====== End Dashboard Wrap ======-->
+
+    <!--====== jQuery ======-->
+    <script src="assets/js/jquery.min.js"></script>
+    <!--====== Popper JS ======-->
+    <script src="assets/js/popper.min.js"></script>
+    <!--====== Bootstrap 4 JS ======-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!--====== Plugins ======-->
+    <script src="assets/js/plugins.js"></script>
+    <!--====== Dr Organics Membership JS ======-->
+    <script src="assets/js/membership.js"></script>
+
+</body>
+</html>

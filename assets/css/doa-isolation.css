@@ -1,0 +1,294 @@
+/**
+ * Dr Organics Academy — Style Isolation System
+ *
+ * All rules are scoped to academy pages only. Theme CSS (Gardn, Hello Elementor, etc.)
+ * must not change layout inside .doa-app, and plugin CSS must not rely on unscoped globals.
+ */
+
+html.doa-isolated-root,
+body.doa-isolated-page {
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+body.doa-isolated-page {
+    background: #ffffff;
+    color: #2f2f2f;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+body.doa-isolated-page.dro-dashboard-body {
+    background-color: #f5f6fa;
+}
+
+body.doa-isolated-page.dro-admin-body {
+    background-color: #f5f6fa;
+}
+
+#doa-academy-root.doa-app,
+.doa-app.droa-app {
+    position: relative;
+    z-index: 1;
+    isolation: isolate;
+    contain: layout style;
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    color: #2f2f2f;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: left;
+    background: transparent;
+}
+
+.doa-app *,
+.doa-app *::before,
+.doa-app *::after {
+    box-sizing: border-box;
+}
+
+.doa-app img,
+.doa-app svg,
+.doa-app video {
+    max-width: 100%;
+}
+
+.doa-app .dro-lib-thumb img,
+.doa-app .dro-lib-thumb-img,
+.doa-app .dro-video-row-thumb img,
+.doa-app .dro-admin-video-thumb img,
+.doa-app .dro-related-thumb img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+}
+
+/* Topbar profile — prevent theme flex/position overrides */
+.doa-app .dro-topbar-user {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none !important;
+    white-space: nowrap;
+}
+
+.doa-app .dro-topbar-avatar,
+.doa-app .dro-topbar-avatar.has-photo {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    overflow: hidden;
+    line-height: 1;
+}
+
+.doa-app .dro-topbar-avatar .dro-avatar-img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    display: block;
+}
+
+.doa-app .dro-topbar-name {
+    display: inline-block !important;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.doa-app h1,
+.doa-app h2,
+.doa-app h3,
+.doa-app h4,
+.doa-app h5,
+.doa-app h6 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 0;
+    color: inherit;
+}
+
+.doa-app p {
+    margin: 0;
+}
+
+.doa-app ul,
+.doa-app ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.doa-app a {
+    color: inherit;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.doa-app a:hover,
+.doa-app a:focus {
+    color: inherit;
+    text-decoration: none;
+}
+
+.doa-app button,
+.doa-app input,
+.doa-app select,
+.doa-app textarea {
+    font: inherit;
+    color: inherit;
+}
+
+.doa-app button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.doa-app label {
+    margin-bottom: 0;
+}
+
+.doa-app i,
+.doa-app span.doa-inline-icon {
+    font-style: normal;
+}
+
+/* Sidebar — prevent theme link styles breaking active state */
+.doa-app .dro-sidebar-nav a {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    text-decoration: none !important;
+    color: #0b3d2c !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    outline: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+.doa-app .dro-sidebar-nav a:hover {
+    background: rgba(11, 61, 44, 0.06) !important;
+    color: #0b3d2c !important;
+}
+
+.doa-app .dro-sidebar-nav a.active {
+    background: rgba(42, 125, 46, 0.12) !important;
+    color: #0b3d2c !important;
+}
+
+.doa-app .dro-sidebar-nav a.active i {
+    color: #2a7d2e !important;
+}
+
+.doa-app .dro-sidebar-nav a.dro-sidebar-logout {
+    color: #c0392b !important;
+}
+
+.doa-app .dro-sidebar-nav a.dro-sidebar-logout:hover {
+    background: rgba(192, 57, 43, 0.08) !important;
+    color: #c0392b !important;
+}
+
+/* Topbar / alerts */
+.doa-app .dro-dash-topbar,
+.doa-app .dro-dash-topbar * {
+    box-sizing: border-box;
+}
+
+.doa-app .dro-notify-dropdown,
+.doa-app .dro-notify-wrap .dro-notify-dropdown {
+    font-family: "Roboto", sans-serif;
+}
+
+.doa-app .dro-notification-item.unread {
+    background: rgba(42, 125, 46, 0.08) !important;
+}
+
+/* Forms — keep plugin field styling */
+.doa-app .form_control,
+.doa-app .dro-admin-input,
+.doa-app .dro-form-input {
+    width: 100%;
+    max-width: 100%;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #2f2f2f;
+    background: #ffffff;
+    border: 1px solid #dde3df;
+    border-radius: 6px;
+    box-shadow: none !important;
+    appearance: none;
+}
+
+.doa-app .main-btn,
+.doa-app .primary-btn,
+.doa-app .bordered-btn {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    text-decoration: none !important;
+    box-shadow: none !important;
+}
+
+/* Bootstrap grid inside academy shell only */
+.doa-app .container,
+.doa-app .container-fluid,
+.doa-app .row,
+.doa-app [class*="col-"] {
+    box-sizing: border-box;
+}
+
+/* Tables */
+.doa-app .table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+}
+
+.doa-app .table th,
+.doa-app .table td {
+    vertical-align: middle;
+}
+
+/* Stat cards / panels */
+.doa-app .dro-stat-card,
+.doa-app .dro-admin-panel,
+.doa-app .dro-panel {
+    background: #ffffff;
+    color: #2f2f2f;
+}
+
+.doa-app .doa-admin-loading-note {
+    margin: 0;
+    padding: 24px 12px;
+    text-align: center;
+    color: #66716b;
+    font-size: 14px;
+}
+
+/* Block editor / theme content bleed */
+body.doa-isolated-page .entry-content > *:not(.doa-app):not(#doa-academy-root),
+body.doa-isolated-page .site-content > *:not(.doa-app):not(#doa-academy-root) {
+    display: none !important;
+}

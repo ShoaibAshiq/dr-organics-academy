@@ -1,0 +1,21 @@
+/**
+ * DOA Academy wp-admin sidebar — show tab submenu on hover only.
+ */
+
+#adminmenu .toplevel_page_doa-settings .wp-submenu {
+	min-width: 11.5rem;
+}
+
+#adminmenu .toplevel_page_doa-settings .wp-submenu li a {
+	padding-left: 12px;
+}
+
+/* Expanded sidebar: WP keeps the submenu open on the active page — override that. */
+body:not(.folded) #adminmenu .toplevel_page_doa-settings.wp-has-current-submenu .wp-submenu,
+body:not(.folded) #adminmenu .toplevel_page_doa-settings.wp-menu-open .wp-submenu {
+	display: none;
+}
+
+body:not(.folded) #adminmenu .toplevel_page_doa-settings:hover .wp-submenu {
+	display: block;
+}

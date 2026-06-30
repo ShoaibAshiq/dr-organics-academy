@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Upload Video — Dr Organics Academy Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/membership.css">
+</head>
+<body class="dro-dashboard-body dro-admin-body">
+
+    <div class="dro-sidebar-overlay" id="dro-sidebar-overlay"></div>
+    <div class="dro-dashboard-wrap">
+
+        <aside class="dro-dashboard-sidebar dro-admin-sidebar" id="dro-dashboard-sidebar">
+            <div class="dro-admin-sidebar-label"><i class="fas fa-shield-alt"></i> Admin Panel</div>
+            <nav class="dro-sidebar-nav">
+                <a href="admin-dashboard.html"><i class="fas fa-th-large"></i><span>Overview</span></a>
+                <a href="admin-upload-video.html" class="active"><i class="fas fa-cloud-upload-alt"></i><span>Upload Video</span></a>
+                <a href="admin-video-library.html"><i class="fas fa-play-circle"></i><span>Video Library</span></a>
+                <a href="admin-videos.html"><i class="fas fa-video"></i><span>Manage Videos</span></a>
+                <a href="admin-comments.html"><i class="fas fa-comments"></i><span>Comments</span><span class="dro-sidebar-count">3</span></a>
+                <a href="admin-members.html"><i class="fas fa-users"></i><span>Members</span></a>
+                <a href="admin-subscriptions.html"><i class="fas fa-receipt"></i><span>Subscriptions</span></a>
+                <a href="admin-notifications.html"><i class="fas fa-bullhorn"></i><span>Notifications</span></a>
+                <a href="admin-profile.html"><i class="fas fa-user"></i><span>My Profile</span></a>
+                <a href="login.html" class="dro-sidebar-logout"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a>
+            </nav>
+        </aside>
+
+        <div class="dro-dashboard-content-col">
+            <header class="dro-dash-topbar">
+                <button class="dro-hamburger d-lg-none" id="dro-sidebar-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="admin-dashboard.html" class="dro-topbar-logo"><img src="https://drorganicslivingsoil.co.uk/wp-content/uploads/2025/09/logo-1-1.png" alt="Dr Organics Academy"></a>
+                <div class="dro-topbar-actions">
+                    <span class="dro-admin-topbar-badge d-none d-md-inline">Administrator</span>
+
+                    <div class="dro-notify-wrap">
+                        <button type="button" class="dro-topbar-notify" id="dro-admin-notify-toggle" aria-label="Notifications" aria-expanded="false">
+                            <i class="far fa-bell"></i>
+                            <span class="dro-topbar-notify-badge">3</span>
+                        </button>
+                        <div class="dro-notify-dropdown" id="dro-admin-notify-dropdown">
+                            <div class="dro-notify-dropdown-head">
+                                <h4>Admin Alerts</h4>
+                                <span class="dro-notify-dropdown-count">3 new</span>
+                            </div>
+                            <div class="dro-notify-dropdown-body">
+                                <a href="admin-comments.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-orange"><i class="fas fa-comments"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text"><strong>3 comments</strong> need moderation</p>
+                                        <span class="dro-notif-time">2 hours ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-members.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-green"><i class="fas fa-user-plus"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New member signup: <strong>David Khan</strong></p>
+                                        <span class="dro-notif-time">1 day ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-subscriptions.html" class="dro-notification-item unread">
+                                    <div class="dro-notif-icon dro-notif-red"><i class="fas fa-exclamation-circle"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">Failed payment from <strong>David Khan</strong></p>
+                                        <span class="dro-notif-time">2 days ago</span>
+                                    </div>
+                                </a>
+                                <a href="admin-subscriptions.html" class="dro-notification-item">
+                                    <div class="dro-notif-icon dro-notif-grey"><i class="fas fa-credit-card"></i></div>
+                                    <div class="dro-notif-content">
+                                        <p class="dro-notif-text">New subscription: <strong>Emma Wilson</strong></p>
+                                        <span class="dro-notif-time">3 days ago</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="dro-notify-dropdown-foot">
+                                <a href="admin-notifications.html">Send notification to members</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="admin-profile.html" class="dro-topbar-user"><span class="dro-topbar-avatar dro-admin-avatar" id="dro-admin-topbar-avatar">DO</span><span class="dro-topbar-name d-none d-sm-inline" id="dro-admin-topbar-name">Dr Organics Admin</span></a>
+                </div>
+            </header>
+
+            <main class="dro-dashboard-main">
+                <div class="dro-page-header">
+                    <h2 class="dro-page-title">Upload Video</h2>
+                    <p class="dro-page-sub">Add new videos and manage categories for the member library.</p>
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-8 col-12">
+                        <div class="dro-admin-panel">
+                            <h3 class="dro-panel-label"><i class="fas fa-cloud-upload-alt mr-2"></i>New Video</h3>
+
+                            <div class="dro-admin-success" id="dro-upload-success" role="alert">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Video uploaded successfully. It is now live in the library.</span>
+                            </div>
+
+                            <div class="dro-upload-progress-wrap" id="dro-upload-progress-wrap" hidden>
+                                <div class="dro-upload-progress-head">
+                                    <span id="dro-upload-progress-label"><i class="fas fa-spinner fa-spin mr-2"></i>Uploading video...</span>
+                                    <span id="dro-upload-progress-pct">0%</span>
+                                </div>
+                                <div class="dro-upload-progress-bar">
+                                    <div class="dro-upload-progress-fill" id="dro-upload-progress-fill"></div>
+                                </div>
+                                <p class="dro-upload-progress-meta" id="dro-upload-progress-meta">0 MB of 0 MB</p>
+                                <p class="dro-upload-progress-file" id="dro-upload-progress-file"></p>
+                            </div>
+
+                            <form class="dro-admin-form" id="dro-upload-form">
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-video-title">Video Title</label>
+                                    <input type="text" class="form_control dro-admin-input" id="dro-video-title" name="title" placeholder="e.g. Building Your First Living Soil Bed" required>
+                                </div>
+
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-video-desc">Description</label>
+                                    <textarea class="form_control dro-admin-input dro-admin-textarea" id="dro-video-desc" name="description" rows="5" placeholder="Describe what members will learn..." required></textarea>
+                                </div>
+
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-video-category">Category</label>
+                                    <select class="form_control dro-admin-input dro-admin-select dro-category-select" id="dro-video-category" name="category" required>
+                                        <option value="">Select category</option>
+                                    </select>
+                                </div>
+
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-video-file">Video File</label>
+                                    <div class="dro-admin-file-wrap">
+                                        <input type="file" class="dro-admin-file" id="dro-video-file" name="video" accept="video/*" required>
+                                        <label for="dro-video-file" class="dro-admin-file-label">
+                                            <i class="fas fa-film"></i>
+                                            <span>Choose video file (MP4, MOV, WEBM)</span>
+                                        </label>
+                                    </div>
+                                    <p class="dro-upload-file-size" id="dro-video-file-size" hidden></p>
+                                </div>
+
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-thumb-file">Thumbnail <span class="dro-optional-label">(optional — Bunny auto-generates)</span></label>
+                                    <div class="dro-admin-file-wrap">
+                                        <input type="file" class="dro-admin-file" id="dro-thumb-file" name="thumbnail" accept="image/*">
+                                        <label for="dro-thumb-file" class="dro-admin-file-label">
+                                            <i class="fas fa-image"></i>
+                                            <span>Choose thumbnail image (optional)</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="main-btn primary-btn" id="dro-upload-submit-btn"><i class="fas fa-upload mr-2"></i> Upload Video</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12">
+                        <div class="dro-admin-panel dro-admin-help-panel">
+                            <h3 class="dro-panel-label"><i class="fas fa-info-circle mr-2"></i>Upload Tips</h3>
+                            <ul class="dro-admin-help-list">
+                                <li><i class="fas fa-check"></i> Use a clear, descriptive title</li>
+                                <li><i class="fas fa-check"></i> Assign the correct category</li>
+                                <li><i class="fas fa-check"></i> Upload a high-quality thumbnail</li>
+                                <li><i class="fas fa-check"></i> MP4 format recommended for best compatibility</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="dro-admin-panel" id="dro-categories-section">
+                    <div class="dro-admin-table-head">
+                        <h3 class="dro-panel-label"><i class="fas fa-tags mr-2"></i>Video Categories</h3>
+                        <span class="dro-admin-table-count" id="dro-category-count">3 total</span>
+                    </div>
+                    <p class="dro-admin-panel-sub">Add categories here — they appear in the upload form above.</p>
+
+                    <div class="row">
+                        <div class="col-lg-4 col-md-5 col-12">
+                            <div class="dro-admin-success" id="dro-category-success" role="alert">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Category added successfully.</span>
+                            </div>
+                            <form class="dro-admin-form" id="dro-category-form" method="post" action="#">
+                                <div class="form_group dro-admin-field">
+                                    <label for="dro-category-name">Category Name</label>
+                                    <input type="text" class="form_control dro-admin-input" id="dro-category-name" name="category_name" autocomplete="off" placeholder="e.g. Harvest Tips" required>
+                                </div>
+                                <button type="submit" class="main-btn primary-btn"><i class="fas fa-plus mr-2"></i> Add Category</button>
+                            </form>
+                        </div>
+                        <div class="col-lg-8 col-md-7 col-12">
+                            <div class="table-responsive">
+                                <table class="table dro-admin-table">
+                                    <thead><tr><th>Category</th><th>Actions</th></tr></thead>
+                                    <tbody id="dro-category-list"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tus-js-client@3.1.3/dist/tus.min.js"></script>
+    <script src="assets/js/membership.js"></script>
+    <script src="local-bunny-test/bunny-test.js" data-api="local-bunny-test/bunny-api.php"></script>
+</body>
+</html>
