@@ -193,6 +193,8 @@
     margin-bottom: 0;
 }#doa-admin-panel .dro-privacy-title, .doa-portal .dro-privacy-title, .doa-app .dro-privacy-title, body.doa-page-privacy .dro-legal-hero h2{
     color: #c0392b;
+}#doa-admin-panel .dro-terms-title, .doa-portal .dro-terms-title, .doa-app .dro-terms-title, body.doa-page-terms .dro-legal-hero h2{
+    color: #c0392b;
 }#doa-admin-panel .dro-legal-date, .doa-portal .dro-legal-date{
     margin-top: 12px;
     font-size: 14px;
